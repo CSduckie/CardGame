@@ -9,6 +9,8 @@ EditorBuildSettings:
     path: Assets/Scenes/MinorEnemy.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   m_configObjects:
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 138cb95f5725d3f42bc57ce991eabdb9, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: 80cd5175f2745a440afb7c64da12d9a0, type: 2}
     com.unity.addressableassets: {fileID: 11400000, guid: 7da4228db6b944040af4e9b5bf899a69, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

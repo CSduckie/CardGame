@@ -56,6 +56,6 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "Portfolio-Card-Clone.sln",
+    "dotnet.defaultSolution": "Portforlio-Card.sln",
     "dotrush.roslyn.projectOrSolutionFiles": []
 }
