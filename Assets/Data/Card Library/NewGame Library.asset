@@ -29,3 +29,5 @@ MonoBehaviour:
     amount: 1
   - cardData: {fileID: 11400000, guid: bdf9f54fea7c69d459972e4347cd7667, type: 2}
     amount: 5
+  - cardData: {fileID: 11400000, guid: 4a537a109b1272c42a8e94d2cb8a7ca6, type: 2}
+    amount: 8

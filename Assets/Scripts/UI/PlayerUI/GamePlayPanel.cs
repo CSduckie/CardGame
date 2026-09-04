@@ -9,6 +9,9 @@ public class GamePlayPanel : MonoBehaviour
     public ObjectEventSO playerTurnEndEvent;
     public Button endTurnButton;
 
+    public event System.Action PlayerTurnStarted;
+    public event System.Action BeforePlayerTurnEnd;
+
     [Header("Buff UI")]
     public GameObject buffUIPanel;
     [Header("伤害计算UI")]
@@ -29,6 +32,8 @@ public class GamePlayPanel : MonoBehaviour
 
     public void OnPlayerTurnStart()
     {
+        PlayerTurnStarted?.Invoke();
+
         //检查棋盘上是否有卡牌，如果有，则启动结束回合按钮
         if(gameBoardController.CheckHasSoilderOnBoard())
             endTurnButton.interactable = true;
@@ -39,6 +44,7 @@ public class GamePlayPanel : MonoBehaviour
 
     public void OnPlayerTurnEnd()
     {
+        BeforePlayerTurnEnd?.Invoke();
         playerTurnEndEvent.RaisEvent(null, this);
         endTurnButton.interactable = false;
     }
