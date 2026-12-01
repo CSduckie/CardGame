@@ -1,0 +1,6 @@
+2026-11-11 PDF 素材更新记录
+- 导出源：Docs/Portfolio/build_figma_replica.py，7页3508×1240，沿用已确认的 Figma Frame 1-7。
+- 当前实拍：Docs/Portfolio/RuntimeScreenshots/Current，共12张实际Game View截图。04-collection-bottom未使用，无需生成。
+- 更新农场场景、灰蓝鹅头像及框、图标和底色、90%卡牌伤害文字、悬停与入槽、Boss预警与清除。
+- 拍摄Boss时，原GamePlayPanel.UpdateDamageUI第97行在移动换父节点期间发生空引用，导致TurnBaseManager未自动进入下一玩家回合。等待移动完成后，通过现有PlayerTurnStart事件进入第2回合并记录预警。代码未修改。
+- 结束截图后恢复15个运行时数据资产，Assets/Data/Scenes/Scripts/Prefab文件哈希与拍摄前一致，CameraScene保持干净。

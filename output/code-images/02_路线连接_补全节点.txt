@@ -1,0 +1,21 @@
+    private void CreateConnections(List<Room> column1, List<Room> column2)
+    {
+        //HashSet是不允许有重复项的列表
+        HashSet<Room> connectedColumn2Rooms = new();
+
+        foreach (var room in column1)
+        {
+            //使用自建方法获取一个目标房间
+            var targetRoom = ConnectToRandomRoom(room, column2,false);
+            connectedColumn2Rooms.Add(targetRoom);
+        }
+
+        //然后反过来检查第二列中的所有房间是否有连线了，如果有没有连线的房间，则再反向连线
+        foreach(var room in column2)
+        {
+            if(!connectedColumn2Rooms.Contains(room))
+            {
+                ConnectToRandomRoom(room, column1,true);
+            }
+        }
+    }

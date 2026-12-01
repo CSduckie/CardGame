@@ -1,0 +1,22 @@
+    private Room ConnectToRandomRoom(Room room, List<Room> column2,bool check)
+    {
+        Room targetRoom;
+
+        targetRoom = column2[Random.Range(0, column2.Count)];
+
+        if(check)
+        {
+            targetRoom.linkTo.Add(new(room.column, room.row));
+        }
+        else
+        {
+            room.linkTo.Add(new(targetRoom.column, targetRoom.row));
+        }
+
+        //创建不同房间之间的连线
+        var line = Instantiate(linePrefab, transform);
+        line.SetPosition(0, room.transform.position);
+        line.SetPosition(1, targetRoom.transform.position);
+        lines.Add(line);
+        return targetRoom;
+    }

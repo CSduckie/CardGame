@@ -1,0 +1,15 @@
+生成方式：内置 image_gen 图像生成工具。
+用途：作品集 DISPLAY 的大鹅税务官角色概念卡面。
+参考：项目现有大臣、骑士、农民卡面。
+输出：大鹅税务官_卡面_v1.png。
+数值圆框与名称栏有意留空，方便后续排版和数值设计。
+
+完整生成提示词：
+Use case: stylized-concept / card-art variant.
+Edit the FIRST referenced card (大臣.png) into a new original character card: a WHITE GOOSE TAX COLLECTOR, 大鹅税务官. Second and third images are supporting STYLE references from the SAME card deck. Preserve the first image's portrait card proportions and its deck identity: orange-coral ornamental medieval frame on solid black, thin muted blue and gold outer border, blank ivory circular stat medallion in the upper left, small star ornament centered on top, blank black name plaque at the bottom. Entire frame visible, straight-on flat card, no perspective mockup, no external environment.
+
+Replace the minister character with an unmistakable white domestic GOOSE, with a long curved elegant neck, elongated orange bill, white plumage, small narrow stern eyes. Proud, slightly suspicious bureaucratic expression, head large and very readable at avatar scale. Anthropomorphic medieval royal revenue officer, wearing an exaggerated black and deep crimson official robe with cobalt-blue lapels and limited warm golden accents, broad angular collar and a theatrical official cap. Three-quarter pose, character fills the card. One feathered hand/wing firmly holds a thick open tax ledger with non-letter ruled entries and tiny tally marks; the other raises a chunky wax-seal stamp. A modest coin pouch with a few clear gold coins hangs at the belt. These three tax collection props must be visually readable, uncluttered. Two arms only, coherent anatomy. No human face, no weapons.
+
+Match the supplied drawing style closely: bold irregular black ink outlines, large hard-edged flat color shapes, exaggerated angular silhouette, graphic medieval storybook / tarot poster quality, lightly distressed paper grain, very restrained hatching, almost no smooth shading. White goose against a muted violet textured field. Orange-coral ornate frame matching the deck. Keep bold black negative shapes and vibrant red/cobalt/gold contrasts. This must feel like a new member of the user's existing deck, not a generic polished mobile-game mascot.
+
+No readable typography anywhere: keep top-left stat circle and lower black nameplate blank, no arbitrary attack values, no logos, no watermarks, no English or Chinese title, no labels. One finished portrait card only, high resolution, opaque background.

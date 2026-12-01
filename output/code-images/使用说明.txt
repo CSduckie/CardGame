@@ -1,0 +1,30 @@
+代码图使用说明
+
+5 张图片均取自当前 Unity 项目的真实源码。保留原始行号，只做配色、缩进展示和高亮。
+第 1 张为 CreateMap 的中间节选；其他图片展示对应完整方法。TXT 为未经改写的原始片段。
+PNG 可直接导入 Figma；本次没有修改游戏代码或已导出的作品集 PDF。
+
+地图生成：按列布置房间
+Assets/Scripts/MonoBehaviour/Room/MapGenerator.cs  L71-L107
+读取每列配置，随机确定房间数量；按高度分布房间，并为中间列加入横向偏移。
+重点：整数 Random.Range 不包含上限；首列与末列不加入随机横向偏移。
+
+路线连接：补全遗漏节点
+Assets/Scripts/MonoBehaviour/Room/MapGenerator.cs  L135-L155
+先为前一列的每个房间连线，再给后一列尚未被连接的房间补线。
+重点：保证前列有出路、后列有来路；这里不负责消除路线交叉。
+
+路线连接：记录关系与绘制路线
+Assets/Scripts/MonoBehaviour/Room/MapGenerator.cs  L157-L178
+随机选择目标，把连接关系写入 linkTo，再用 LineRenderer 绘制两个房间之间的路线。
+重点：check 用于反向补线，保存的 linkTo 方向仍然是前一列指向后一列。
+
+卡牌计算：基础数值与列修正
+Assets/Scripts/GameBoard/GameBoardController.cs  L87-L117
+从基础攻击与成长修正重新计算，应用所在列的加法或乘法，再处理特殊地格。
+重点：每列重新计算，不累加上一列结果；isIgnoreModifier 可跳过数值覆盖。
+
+回合结算：合并加法与倍率
+Assets/Scripts/GameBoard/GameBoardController.cs  L135-L172
+分别累加加法卡与倍率卡，加入临时加成后扣除敌人生命，并清空临时数值。
+总伤害 =（加法卡合计 + 临时加值）×（1 + 倍率卡合计 + 临时倍率）

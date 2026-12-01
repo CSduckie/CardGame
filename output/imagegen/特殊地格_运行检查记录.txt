@@ -1,0 +1,9 @@
+Cold icon, warning restore and clear PASS
+Tower icon, warning restore and clear PASS
+Posion icon, warning restore and clear PASS
+Trap icon, warning restore and clear PASS
+Tower 8→10, Poison 8→4, Cold freeze PASS
+Skill random cleanse and Sapper slot cleanse PASS
+Trap destroys card and clears icon/state after 1 second PASS
+Boss generated valid icons=3 types=Cold,Trap,Tower warning slots=3 turn=2 PASS
+Boss attack destroys first-column card; 3 warning icons clear; placeholders remain hidden PASS

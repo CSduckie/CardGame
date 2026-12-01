@@ -1,0 +1,127 @@
+[
+  {
+    "stem": "01_地图生成_房间布局",
+    "title": "地图生成：按列布置房间",
+    "group": "MAP GENERATION",
+    "file": "Assets/Scripts/MonoBehaviour/Room/MapGenerator.cs",
+    "start": 71,
+    "end": 107,
+    "subtitle": "读取每列配置，随机确定房间数量；按高度分布房间，并为中间列加入横向偏移。",
+    "note": "重点：整数 Random.Range 不包含上限；首列与末列不加入随机横向偏移。",
+    "image": "01_地图生成_房间布局.png",
+    "size": [
+      3000,
+      2649
+    ],
+    "source_sha256": "1c23824b8aab2d7b700203ccaba6702628d96a995bf93f647c35cddd0393d43d",
+    "highlight_lines": [
+      75,
+      79,
+      87,
+      99,
+      102,
+      104,
+      107
+    ]
+  },
+  {
+    "stem": "02_路线连接_补全节点",
+    "title": "路线连接：补全遗漏节点",
+    "group": "MAP CONNECTIONS",
+    "file": "Assets/Scripts/MonoBehaviour/Room/MapGenerator.cs",
+    "start": 135,
+    "end": 155,
+    "subtitle": "先为前一列的每个房间连线，再给后一列尚未被连接的房间补线。",
+    "note": "重点：保证前列有出路、后列有来路；这里不负责消除路线交叉。",
+    "image": "02_路线连接_补全节点.png",
+    "size": [
+      3000,
+      1785
+    ],
+    "source_sha256": "1c23824b8aab2d7b700203ccaba6702628d96a995bf93f647c35cddd0393d43d",
+    "highlight_lines": [
+      138,
+      143,
+      144,
+      150,
+      152
+    ]
+  },
+  {
+    "stem": "03_路线连接_记录与绘制",
+    "title": "路线连接：记录关系与绘制路线",
+    "group": "MAP CONNECTIONS",
+    "file": "Assets/Scripts/MonoBehaviour/Room/MapGenerator.cs",
+    "start": 157,
+    "end": 178,
+    "subtitle": "随机选择目标，把连接关系写入 linkTo，再用 LineRenderer 绘制两个房间之间的路线。",
+    "note": "重点：check 用于反向补线，保存的 linkTo 方向仍然是前一列指向后一列。",
+    "image": "03_路线连接_记录与绘制.png",
+    "size": [
+      3000,
+      1839
+    ],
+    "source_sha256": "1c23824b8aab2d7b700203ccaba6702628d96a995bf93f647c35cddd0393d43d",
+    "highlight_lines": [
+      161,
+      165,
+      169,
+      173,
+      174,
+      175
+    ]
+  },
+  {
+    "stem": "04_卡牌计算_基础值与列修正",
+    "title": "卡牌计算：基础数值与列修正",
+    "group": "CARD CALCULATION",
+    "file": "Assets/Scripts/GameBoard/GameBoardController.cs",
+    "start": 87,
+    "end": 117,
+    "subtitle": "从基础攻击与成长修正重新计算，应用所在列的加法或乘法，再处理特殊地格。",
+    "note": "重点：每列重新计算，不累加上一列结果；isIgnoreModifier 可跳过数值覆盖。",
+    "image": "04_卡牌计算_基础值与列修正.png",
+    "size": [
+      3000,
+      2325
+    ],
+    "source_sha256": "38ceb6aa7671f48d7897c0ff5c80dbe86e27e3cc0f481f11862026ccdbd078ed",
+    "highlight_lines": [
+      93,
+      96,
+      98,
+      102,
+      106,
+      108,
+      112,
+      115
+    ]
+  },
+  {
+    "stem": "05_回合结算_总伤害",
+    "title": "回合结算：合并加法与倍率",
+    "group": "DAMAGE CALCULATION",
+    "file": "Assets/Scripts/GameBoard/GameBoardController.cs",
+    "start": 135,
+    "end": 172,
+    "subtitle": "分别累加加法卡与倍率卡，加入临时加成后扣除敌人生命，并清空临时数值。",
+    "note": "总伤害 =（加法卡合计 + 临时加值）×（1 + 倍率卡合计 + 临时倍率）",
+    "image": "05_回合结算_总伤害.png",
+    "size": [
+      3000,
+      2703
+    ],
+    "source_sha256": "38ceb6aa7671f48d7897c0ff5c80dbe86e27e3cc0f481f11862026ccdbd078ed",
+    "highlight_lines": [
+      139,
+      140,
+      148,
+      150,
+      154,
+      160,
+      165,
+      168,
+      169
+    ]
+  }
+]

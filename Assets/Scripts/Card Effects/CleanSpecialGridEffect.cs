@@ -23,9 +23,7 @@ public class CleanSpecialGridEffect : Effect
         if(specialGridList.Count > 0)
         {
             int randomIndex = Random.Range(0, specialGridList.Count);
-            specialGridList[randomIndex].isSpecial = false;
-            specialGridList[randomIndex].specialGridType = SpecialGridType.None;
-            specialGridList[randomIndex].GetComponent<SpriteRenderer>().color = new Color(1, 1, 1, 0);
+            specialGridList[randomIndex].ClearSpecialGrid();
         }
     }
 
@@ -42,9 +40,7 @@ public class CleanSpecialGridEffect : Effect
         SlotController currentSlot = from.transform.parent.GetComponent<SlotController>();
         if(currentSlot.isSpecial)
         {
-            currentSlot.isSpecial = false;
-            currentSlot.specialGridType = SpecialGridType.None;
-            currentSlot.GetComponent<SpriteRenderer>().color = new Color(1, 1, 1, 0);
+            currentSlot.ClearSpecialGrid();
             from.isMultiply = true;
             from.multiplyText.text = "X";
         }

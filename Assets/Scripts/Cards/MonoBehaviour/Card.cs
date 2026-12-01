@@ -16,6 +16,15 @@ public class Card : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
 
     private bool isDragging = false;
 
+    [Header("卡牌大小")]
+    public float handScale = 1f;
+    public float slotScale = 1.1f;
+
+    [Header("卡牌描述")]
+    public SpriteRenderer cardDescriptionBackground;
+    public float descriptionFadeDuration = 0.2f;
+    private Sequence descriptionSequence;
+
     [Header("卡牌原始坐标数据")]
     public Vector3 originalPosition{get; private set;}
     private Quaternion originalRotation;
@@ -49,9 +58,13 @@ public class Card : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
     public void Init(CardDataSO _cardData)
     {
         cardData = _cardData;
+        isPlaced = false;
         cardName.text = _cardData.cardName;
         cardSprite.sprite = _cardData.cardImage;
         attackText.text = _cardData.Attack.ToString();
+        Color valueTextColor = new Color(0.07f, 0.08f, 0.12f, 1f);
+        attackText.color = valueTextColor;
+        multiplyText.color = valueTextColor;
         cardDescription.text = _cardData.description;
         cardType = _cardData.cardType;
         isMultiply = _cardData.isMultiply;
@@ -65,6 +78,7 @@ public class Card : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
             CardType.Skill => "Skill",
             _ => throw new System.NotImplementedException(),
         };
+        HideCardDescription(true);
     }
 
     private void Update()
@@ -87,9 +101,10 @@ public class Card : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
 
     public void OnPointerEnter(PointerEventData eventData)
     {
+        if(PlayerHandManager.instance != null && PlayerHandManager.instance.isDraggingCard) return;
+        ShowCardDescription();
         if(isAnimating) return;
         if(isPlaced) return;
-        if(PlayerHandManager.instance.isDraggingCard) return;
         //Debug.Log("OnPointerEnter");
         //动画序列
         currentSequence?.Kill();
@@ -109,12 +124,66 @@ public class Card : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
 
     public void OnPointerExit(PointerEventData eventData)
     {
+        HideCardDescription();
         if(isAnimating) return;
         if(isPlaced) return;
-        if(PlayerHandManager.instance.isDraggingCard) return;
+        if(PlayerHandManager.instance != null && PlayerHandManager.instance.isDraggingCard) return;
         //Debug.Log("OnPointerExit");
         ResetCardTransform();
     }
+
+    #region 卡牌描述
+    private void ShowCardDescription()
+    {
+        descriptionSequence?.Kill();
+        if(cardDescription == null) return;
+
+        descriptionSequence = DOTween.Sequence();
+        descriptionSequence.Join(DOTween.To(() => cardDescription.alpha,
+            value => cardDescription.alpha = value, 1f, descriptionFadeDuration));
+        if(cardDescriptionBackground != null)
+        {
+            descriptionSequence.Join(cardDescriptionBackground.DOFade(0.92f, descriptionFadeDuration));
+        }
+        descriptionSequence.SetUpdate(true);
+        descriptionSequence.Play();
+    }
+
+    private void HideCardDescription(bool _immediately = false)
+    {
+        descriptionSequence?.Kill();
+        if(cardDescription == null) return;
+
+        if(_immediately)
+        {
+            cardDescription.alpha = 0f;
+            if(cardDescriptionBackground != null)
+            {
+                Color backgroundColor = cardDescriptionBackground.color;
+                backgroundColor.a = 0f;
+                cardDescriptionBackground.color = backgroundColor;
+            }
+            return;
+        }
+
+        descriptionSequence = DOTween.Sequence();
+        descriptionSequence.Join(DOTween.To(() => cardDescription.alpha,
+            value => cardDescription.alpha = value, 0f, descriptionFadeDuration));
+        if(cardDescriptionBackground != null)
+        {
+            descriptionSequence.Join(cardDescriptionBackground.DOFade(0f, descriptionFadeDuration));
+        }
+        descriptionSequence.SetUpdate(true);
+        descriptionSequence.Play();
+    }
+
+    private void OnDisable()
+    {
+        currentSequence?.Kill();
+        transform.DOKill();
+        HideCardDescription(true);
+    }
+    #endregion
 
     #region 卡牌的动画
     //卡牌的动画
@@ -124,7 +193,7 @@ public class Card : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
         if(isPlaced) return;
         currentSequence?.Kill();
         currentSequence = DOTween.Sequence();
-        currentSequence.Join(transform.DOScale(Vector3.one * 0.8f, 0.1f));
+        currentSequence.Join(transform.DOScale(Vector3.one * handScale, 0.1f));
         currentSequence.Play();
         currentSequence.onComplete += () => {
             currentSequence.Kill();
@@ -145,7 +214,7 @@ public class Card : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
         isAnimating = true;
         currentSequence?.Kill();
         currentSequence = DOTween.Sequence();
-        currentSequence.Join(transform.DOScale(Vector3.one, 0.1f));
+        currentSequence.Join(transform.DOScale(Vector3.one * handScale, 0.1f));
         currentSequence.Join(transform.DOMove(originalPosition, 0.1f));
         currentSequence.Join(transform.DORotate(originalRotation.eulerAngles, 0.1f));
         GetComponent<SortingGroup>().sortingOrder = originalLayerOrder;
@@ -289,8 +358,10 @@ public class Card : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
     private IEnumerator ClearSpecialGridEffect(SlotController _targetSlot)
     {
         yield return new WaitForSeconds(1f);
-        _targetSlot.specialGridType = SpecialGridType.None;
-        _targetSlot.GetComponent<SpriteRenderer>().color = new Color(1,1,1,0f);
+        if (_targetSlot != null)
+        {
+            _targetSlot.ClearSpecialGrid();
+        }
     }
 
     

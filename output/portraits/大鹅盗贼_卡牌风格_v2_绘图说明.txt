@@ -1,0 +1,24 @@
+工具：内置 image_gen，style-transfer EDIT。
+输出：output/portraits/大鹅盗贼_卡牌风格_v2.png
+编辑目标：E:/Portfolio-Card-Clone/output/portraits/大鹅盗贼_正方形.png
+参考1（主风格）：E:/Portfolio-Card-Clone/Assets/Art/卡面_改/独行侠.png
+参考2：E:/Portfolio-Card-Clone/Assets/Art/卡面_改/骑士.png
+参考3：E:/Portfolio-Card-Clone/Assets/Art/卡面_改/狂战士.png
+上述4个实际路径均通过 referenced_image_paths 传入工具。
+原生生成文件：C:/Users/cs200/.codex/generated_images/01a1c957-cbaf-7b82-86d7-45ab7a0f20f2/exec-9562f7fa-3adc-45fc-a3f5-a4d16e4d5dd7.png
+视觉检查：方形、完整尖角兜帽与长尖喙、红围巾、石板蓝披风、细黑线与大块黑色负形；去掉了旧版厚描边与颗粒纸纹。保留鹅、钱袋、匕首识别；无卡框、文字、数字。未覆盖旧图，未修改Unity和PDF。
+
+实际提示词：
+Use case: style-transfer EDIT.
+Image 1 is the edit target, the existing square white-goose thief portrait. Images 2, 3 and 4 are the user's ORIGINAL game cards and are the authoritative visual style references. COMPLETELY REPAINT image 1 to look like a new original card illustration drawn by the same hand as images 2–4. Do not merely recolor or filter the old portrait.
+
+STYLE MATCH PRIORITY:
+Use the INTERIOR FIGURE of Image 2 (hooded Lone Ranger) as the main reference: long pointed slate-blue hood, enormous angular black negative-space shapes, sweeping sharp cloak geometry, economical thin slightly irregular hand-drawn black outlines, broad uniform flat color fields. Use images 3 and 4 for the fanciful avian anatomy and saturated red / blue / ivory color language. Interior lines should be thin, roughly 1–3 pixels at 1024px, never the thick black 10px cartoon outline of image 1. The silhouette is angular and exaggerated, not softly rounded or anatomically realistic. Hard-edged black areas replace shaded modeling. NO grain, paper noise, canvas texture, stippling, gradients, glossy highlights, woodcut texture, crosshatched shadows, or bulky padded clothing.
+
+SUBJECT:
+One adult anthropomorphic WHITE GOOSE THIEF. Preserve the concept only: long white goose neck, very long sharp orange wedge-shaped beak, sly single visible eye, slate-blue angular hood and cloak, black inner hood, bright brick-red scarf sweeping behind the shoulder. One simplified feathered wing-hand grasps a tied small ochre coin pouch with 2–3 flat gold coins visible; the other holds a short simple ivory-bladed dagger downward, visible in the lower part of the portrait. Use only a few decisive feather marks, not detailed furry feather outlines. Strong diagonal beak and cloak contours echo the elongated proportions in the original cards. Keep the face visible inside the hood; unmistakably a goose, not a human assassin.
+
+COMPOSITION:
+Square 1:1 canvas, ideally 1024 x 1024. Single upper-body portrait with the complete head, hood tip, full beak and shoulders inside the image. Upper chest and hands with identifying props visible. Leave a small clear margin above the hood, avoid cropping the head. Plain uniform muted burgundy-red background like the dominant flat field of Image 2, no environment.
+Do NOT copy any outer decorative borders from images 2–4. No card frame, medallion, circle badge, labels, numbers, words, logo or watermark. No extra figures.
+The goal is an unmistakable style match to the ORIGINAL cards, not to the old thick-outline portrait.

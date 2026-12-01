@@ -1,0 +1,14 @@
+生成方式：内置 image_gen（新绘制）。
+用户主题：农场。
+资源：Assets/Art/Background/农场战场背景.png。
+设计：农场外围有谷仓、麦田、栅栏、草垛、蔬菜；中央低对比泥土地留给卡牌格子，右侧留给敌人UI。
+
+完整生成提示词：
+Create a finished 2D illustrated FARM BATTLEFIELD BACKGROUND for a fantasy duck kingdom tactical card game. Landscape 16:9, ideally 2560x1440 or larger, full bleed opaque image. This is a background game asset only, with NO characters, no UI, no cards, no writing, no numbers, no grids or marked slots.
+
+ART DIRECTION: handcrafted vintage storybook/woodcut card-art look, confident irregular black ink contours on farm props, bold simplified flat color shapes, subtle printed paper grain, ochre and burnt orange accents, deep forest green and muted teal vegetation, dusty warm umber earth, cream highlights, a few plum-purple shadows. Match the mood of whimsical medieval illustrated duck playing cards. Charming but mature, stylized rather than realistic, NOT pixel art, NOT 3D rendering, no photographic textures, no glossy gradients. Background contrast should be lower than foreground cards.
+
+COMPOSITION FOR ACTUAL PLAY: near overhead / high bird's-eye view into an open farmyard, very shallow illustrative perspective, no deep vanishing point and no large sky band. The entire central area from x=12% to 78%, y=14% to 88% must be a broad uninterrupted FLAT, QUIET, MEDIUM-DARK DUSTY UMBER/OLIVE EARTH CLEARING with subtle grain and very sparse tiny ground marks. This is where a 5-column, 3-row card board will be overlaid later, so draw no board lines, dividers, stones, props or strong shadows inside that area. The right x=82% to 97%, y=12% to 83% is another quiet low-detail muted earth area behind a future enemy portrait and UI. The bottom middle x=25% to 80%, y=72% to 100% should also remain visually calm for the player's hand. Avoid bright central ground because white dashed slot outlines will sit on it.
+
+FARM IDENTITY AT THE PERIMETER: a small picturesque medieval timber barn with a weathered vermilion roof tucked into the extreme upper-left corner, wheat fields and a low timber fence across the narrow top edge, a wooden wheelbarrow and two hay bales along the far left edge, small cabbage/vegetable beds and pumpkins at the bottom-left corner, and a few crop stalks, subtle fence posts and grass at the far right and bottom corners. Put all detailed illustrated props at the outer edges, with most visual storytelling in the upper 12% and leftmost 10%. Farm props should feel organically connected to the open courtyard rather than an ornamental UI frame. Late-afternoon warmth with soft restrained shadows kept at the edges. Empty rural battlefield, readable and cohesive, no soldiers or animals, no building in the middle, no decorative card border, no text, no watermark.
+

@@ -132,7 +132,6 @@ public class MapCardInventoryUI : MonoBehaviour
         card.name = string.Concat(cardData.cardName, " Card Entry");
         card.transform.localScale = Vector3.one;
         card.InitCard(cardData);
-        ConfigureCardName(card, cardData);
 
         if (card.cardButton != null)
         {
@@ -143,50 +142,11 @@ public class MapCardInventoryUI : MonoBehaviour
         {
             graphic.raycastTarget = false;
         }
+        //保留卡面悬停检测，背包中的卡牌仍然不能点击。
+        card.cardImage.raycastTarget = true;
 
         CreateAmountBadge(card.transform, amount);
         spawnedCards.Add(card.gameObject);
-    }
-
-    private void ConfigureCardName(CardTemplet card, CardDataSO cardData)
-    {
-        if (card.cardName == null)
-        {
-            return;
-        }
-
-        GameObject namePlateObject = new("CardNamePlate", typeof(RectTransform),
-            typeof(CanvasRenderer), typeof(Image));
-        namePlateObject.transform.SetParent(card.transform, false);
-
-        RectTransform namePlateRect = namePlateObject.GetComponent<RectTransform>();
-        namePlateRect.anchorMin = new Vector2(0.5f, 1f);
-        namePlateRect.anchorMax = new Vector2(0.5f, 1f);
-        namePlateRect.pivot = new Vector2(0.5f, 0.5f);
-        namePlateRect.anchoredPosition = new Vector2(0f, -78f);
-        namePlateRect.sizeDelta = new Vector2(218f, 48f);
-
-        Image namePlateImage = namePlateObject.GetComponent<Image>();
-        namePlateImage.sprite = amountBadgeSprite;
-        namePlateImage.color = Color.white;
-        namePlateImage.raycastTarget = false;
-
-        card.cardName.transform.SetParent(namePlateObject.transform, false);
-
-        RectTransform cardNameRect = card.cardName.rectTransform;
-        cardNameRect.anchorMin = Vector2.zero;
-        cardNameRect.anchorMax = Vector2.one;
-        cardNameRect.pivot = new Vector2(0.5f, 0.5f);
-        cardNameRect.anchoredPosition = Vector2.zero;
-        cardNameRect.sizeDelta = new Vector2(-18f, -6f);
-        cardNameRect.localScale = Vector3.one;
-
-        card.cardName.text = cardData.cardName;
-        card.cardName.fontSize = 24f;
-        card.cardName.fontStyle = FontStyles.Bold;
-        card.cardName.alignment = TextAlignmentOptions.Center;
-        card.cardName.color = new Color(0.18f, 0.11f, 0.07f, 1f);
-        card.cardName.raycastTarget = false;
     }
 
     private void CreateAmountBadge(Transform cardTransform, int amount)
@@ -199,8 +159,8 @@ public class MapCardInventoryUI : MonoBehaviour
         badgeRect.anchorMin = Vector2.one;
         badgeRect.anchorMax = Vector2.one;
         badgeRect.pivot = Vector2.one;
-        badgeRect.anchoredPosition = new Vector2(-8f, -8f);
-        badgeRect.sizeDelta = new Vector2(120f, 42f);
+        badgeRect.anchoredPosition = new Vector2(-14f, -12f);
+        badgeRect.sizeDelta = new Vector2(64f, 28f);
 
         Image badgeImage = badgeObject.GetComponent<Image>();
         badgeImage.sprite = amountBadgeSprite;
@@ -221,7 +181,7 @@ public class MapCardInventoryUI : MonoBehaviour
         TextMeshProUGUI amountText = amountTextObject.GetComponent<TextMeshProUGUI>();
         amountText.font = amountFont;
         amountText.text = string.Concat("x", amount);
-        amountText.fontSize = 28f;
+        amountText.fontSize = 18f;
         amountText.fontStyle = FontStyles.Bold;
         amountText.alignment = TextAlignmentOptions.Center;
         amountText.color = new Color(0.18f, 0.11f, 0.07f, 1f);

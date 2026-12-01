@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Bomber
   m_EditorClassIdentifier: Assembly-CSharp::CardDataSO
   cardName: Bomber
-  cardImage: {fileID: 21300000, guid: 6910a350d3c5a3547a64926cff6af83d, type: 3}
+  cardImage: {fileID: 4190659947152685350, guid: 83e4bb143a4afd347adb66d207e20839, type: 3}
   cardType: 0
   isMultiply: 0
   Attack: 0

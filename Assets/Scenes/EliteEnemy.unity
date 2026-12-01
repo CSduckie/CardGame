@@ -589,12 +589,12 @@ GameObject:
   - component: {fileID: 574871784}
   - component: {fileID: 574871783}
   m_Layer: 0
-  m_Name: Field_02
+  m_Name: BattleBackground
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!212 &574871783
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -641,8 +641,8 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 907870031
   m_SortingLayer: 1
-  m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: b9504a0d508014d2db3cf8032b08c9a1, type: 3}
+  m_SortingOrder: -200
+  m_Sprite: {fileID: 21300000, guid: 870b68d8ec10fe34bbce95b9f9837b98, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -662,8 +662,8 @@ Transform:
   m_GameObject: {fileID: 574871782}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -0.25, y: 0, z: 0}
+  m_LocalScale: {x: 1.3319378, y: 1.3319378, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}

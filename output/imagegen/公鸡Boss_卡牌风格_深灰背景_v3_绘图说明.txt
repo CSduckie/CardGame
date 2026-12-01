@@ -1,0 +1,9 @@
+工具：内置 image_gen；仅修改背景色。
+输入：output/portraits/公鸡Boss_卡牌风格_v2.png
+输出：output/portraits/公鸡Boss_卡牌风格_深灰背景_v3.png
+已核对现有10张原卡牌背景，选用没有用于原卡底色的深炭灰。
+
+Use case: precise-object-edit / background recolor.
+Edit target: the supplied square rooster Boss portrait.
+Change ONLY the flat blue BACKGROUND to a considerably darker, neutral deep charcoal gray, near hex #292B2F. Flat opaque charcoal fills every background opening including around the halberd, between the halberd and character, and behind the comb and shoulders. No blue left in the backdrop. Do not add gradient, vignette, lighting, scenery, patterns or new paper/grunge texture.
+Keep the entire rooster character absolutely unchanged: pose, size, exact square composition and crop, red comb/wattles/cape, yellow beak and fasteners, ivory white armor and feathers, green weapon shaft, black linework, thin hatching, all drawing geometry, hand and weapon. Do NOT recolor any part of the character or armor. Do not darken the character. Keep the same flat graphic card-art rendering. No frame, text, badge, watermark. Maintain the square original dimensions. This is strictly one background color change, not a redraw.

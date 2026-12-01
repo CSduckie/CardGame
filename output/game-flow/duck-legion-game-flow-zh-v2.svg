@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1550" viewBox="0 0 1600 1550"><title>鸭子军团游戏流程</title><desc>开始游戏位于最顶部。地图分为奖励关、普通战斗、盗贼精英战与公鸡首领战。奖励关获得卡牌。普通与精英战胜利后返回地图，击败首领后通关并结束游戏。</desc><rect width="1600" height="1550" fill="white"/><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8B929A"/></marker></defs>
+<polyline points='800,102 800,138' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='800,202 800,227' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='800,283 800,308' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='800,372 800,405' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='800,495 800,510 200,510 200,540' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='800,495 800,510 600,510 600,540' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='800,495 800,510 1000,510 1000,540' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='800,495 800,510 1400,510 1400,540' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='200,620 200,660' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='200,740 200,1340 600,1340 600,1370' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='600,620 600,680 1000,680 1000,720' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='1000,620 1000,720' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='1400,620 1400,680 1000,680 1000,720' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='1000,800 1000,840' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='1000,920 1000,960' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='1000,1040 1000,1070' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='885,1130 730,1130' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='470,1130 400,1130 400,760 850,760' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='1115,1130 1260,1130' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='1540,1130 1560,1130 1560,170 950,170' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='1000,1190 1000,1225' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='1120,1280 1260,1280' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='1000,1335 1000,1410 750,1410' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<polyline points='450,1410 60,1410 60,340 650,340' fill='none' stroke='#8B929A' stroke-width='1.8' stroke-linejoin='round' marker-end='url(#arrow)'/>
+<rect x='675' y='38' width='250' height='64' rx='32' fill='#D9F2DF' stroke='#53A66A' stroke-width='1.6'/>
+<text x='800' y='78' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>开始游戏</text>
+<rect x='650' y='138' width='300' height='64' rx='5' fill='#FFF3C4' stroke='#D5AA35' stroke-width='1.6'/>
+<text x='800' y='162' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>进入主菜单</text>
+<text x='800' y='194' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>选择新游戏</text>
+<rect x='650' y='227' width='300' height='56' rx='5' fill='#FFF3C4' stroke='#D5AA35' stroke-width='1.6'/>
+<text x='800' y='263' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>生成地图</text>
+<rect x='650' y='308' width='300' height='64' rx='5' fill='#FFF3C4' stroke='#D5AA35' stroke-width='1.6'/>
+<text x='800' y='332' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>查看地图</text>
+<text x='800' y='364' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>选择路线与关卡</text>
+<polygon points='800,405 920,450 800,495 680,450' fill='#DCE8FF' stroke='#6F94D2' stroke-width='1.6'/>
+<text x='800' y='458' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>关卡类型</text>
+<rect x='70' y='540' width='260' height='80' rx='5' fill='#FFF3C4' stroke='#D5AA35' stroke-width='1.6'/>
+<text x='200' y='588' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>奖励关</text>
+<rect x='470' y='540' width='260' height='80' rx='5' fill='#FFF3C4' stroke='#D5AA35' stroke-width='1.6'/>
+<text x='600' y='572' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>普通战斗</text>
+<text x='600' y='604' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>大鹅税务官</text>
+<rect x='870' y='540' width='260' height='80' rx='5' fill='#FFF3C4' stroke='#D5AA35' stroke-width='1.6'/>
+<text x='1000' y='572' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>精英战斗</text>
+<text x='1000' y='604' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>大鹅盗贼</text>
+<rect x='1270' y='540' width='260' height='80' rx='5' fill='#FFF3C4' stroke='#D5AA35' stroke-width='1.6'/>
+<text x='1400' y='572' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>首领战斗</text>
+<text x='1400' y='604' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>公鸡首领</text>
+<rect x='70' y='660' width='260' height='80' rx='5' fill='#FFF3C4' stroke='#D5AA35' stroke-width='1.6'/>
+<text x='200' y='692' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>获得卡牌</text>
+<text x='200' y='724' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>加入牌组</text>
+<rect x='850' y='720' width='300' height='80' rx='5' fill='#FFF3C4' stroke='#D5AA35' stroke-width='1.6'/>
+<text x='1000' y='752' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>进入战斗回合</text>
+<text x='1000' y='784' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>抽取手牌</text>
+<rect x='850' y='840' width='300' height='80' rx='5' fill='#FFF3C4' stroke='#D5AA35' stroke-width='1.6'/>
+<text x='1000' y='872' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>观察地形与预警</text>
+<text x='1000' y='904' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>部署卡牌</text>
+<rect x='850' y='960' width='300' height='80' rx='5' fill='#FFF3C4' stroke='#D5AA35' stroke-width='1.6'/>
+<text x='1000' y='992' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>结束回合</text>
+<text x='1000' y='1024' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>结算伤害</text>
+<polygon points='1000,1070 1115,1130 1000,1190 885,1130' fill='#DCE8FF' stroke='#6F94D2' stroke-width='1.6'/>
+<text x='1000' y='1138' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>战斗结果</text>
+<rect x='470' y='1090' width='260' height='80' rx='5' fill='#FFF3C4' stroke='#D5AA35' stroke-width='1.6'/>
+<text x='600' y='1122' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>敌人行动</text>
+<text x='600' y='1154' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>卡牌向右推进</text>
+<rect x='1260' y='1090' width='280' height='80' rx='40' fill='#D9F2DF' stroke='#53A66A' stroke-width='1.6'/>
+<text x='1400' y='1122' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>冒险失败</text>
+<text x='1400' y='1154' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>返回主菜单</text>
+<polygon points='1000,1225 1120,1280 1000,1335 880,1280' fill='#DCE8FF' stroke='#6F94D2' stroke-width='1.6'/>
+<text x='1000' y='1272' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>是否为</text>
+<text x='1000' y='1304' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>首领战？</text>
+<rect x='1260' y='1240' width='280' height='80' rx='40' fill='#D9F2DF' stroke='#53A66A' stroke-width='1.6'/>
+<text x='1400' y='1272' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>通关</text>
+<text x='1400' y='1304' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>游戏结束</text>
+<rect x='450' y='1370' width='300' height='80' rx='5' fill='#FFF3C4' stroke='#D5AA35' stroke-width='1.6'/>
+<text x='600' y='1402' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>返回地图</text>
+<text x='600' y='1434' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='24' fill='#343B43'>继续选择路线</text>
+<text x='805' y='1112' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='21' fill='#343B43'>继续战斗</text>
+<text x='1185' y='1112' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='21' fill='#343B43'>失败</text>
+<text x='1045' y='1215' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='21' fill='#343B43'>胜利</text>
+<text x='1185' y='1262' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='21' fill='#343B43'>是</text>
+<text x='1045' y='1367' text-anchor='middle' font-family='Microsoft YaHei, Noto Sans CJK SC, sans-serif' font-size='21' fill='#343B43'>否</text>
+</svg>

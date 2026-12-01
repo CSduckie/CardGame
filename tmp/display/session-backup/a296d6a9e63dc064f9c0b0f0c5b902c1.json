@@ -1,0 +1,1 @@
+{"MonoBehaviour":{"m_Enabled":true,"m_EditorHideFlags":0,"m_Name":"Knight","m_EditorClassIdentifier":"Assembly-CSharp::CardDataSO","cardName":"Knight","cardImage":{"fileID":5509354157723993694,"guid":"021322d3a20b2e748a296c7d861d97d0","type":3},"cardType":0,"isMultiply":false,"Attack":3,"health":3,"cost":2,"effects":[],"description":"This is a Knight"}}

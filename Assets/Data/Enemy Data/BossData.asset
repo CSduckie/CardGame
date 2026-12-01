@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0984d4cf2ac32584b84b6907542bd11b, type: 3}
   m_Name: BossData
   m_EditorClassIdentifier: Assembly-CSharp::EnemyDataSO
-  enemyImage: {fileID: 0}
+  enemyImage: {fileID: 21300000, guid: 50c4287b7dd456943afce23b297830b2, type: 3}
   enemyType: 2
   health: 200
   specialGridCount: 7

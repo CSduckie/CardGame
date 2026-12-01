@@ -1,0 +1,24 @@
+本次修改
+
+美术素材（内置 image_gen）：
+- 新增 Assets/Art/Special Tiles/冻结.png、高塔.png、中毒.png、陷阱.png、袭击预警.png；均为透明 PNG。
+- 更新 Assets/Art/Background/农场战场背景.png，使用卡牌的黑色轮廓和平涂配色；保留小型角落装饰与此前左移位置。
+
+原有代码与预制体：
+- Assets/Prefab/Slot.prefab：新增图标子对象并绑定五张图；保留原有槽轮廓、碰撞尺寸及层级。
+- Assets/Scripts/GameBoard/SlotController.cs：统一设置、显示、清除特殊地格和 Boss 预警图标；旧占位图片始终透明。
+- Assets/Scripts/GameBoard/UIGridController.cs：生成特殊格时调用现有 SlotController；修复 -1（全部类型）错误生成无效格子的问题，随机选择四种有效类型，原枚举数值不变。
+- Assets/Scripts/Cards/MonoBehaviour/Card.cs：陷阱触发后同步清除图标与地格状态。
+- Assets/Scripts/Card Effects/CleanSpecialGridEffect.cs：技能、工兵清理地格时同步清除图标。
+- Assets/Scripts/Enemy/Boss/BossController.cs：第一列袭击预警改为独立图标，取消/结算后恢复显示。
+
+验证：普通战斗自动生成陷阱图标；四种图标切换与清除；高塔8→10、中毒8→4、冻结标记；技能与工兵清理；1秒后陷阱销毁卡牌并清除；Boss随机生成有效类型、第2回合第一列预警、攻击后清除预警与卡牌；无运行错误。
+详细记录：output/imagegen/特殊地格_运行检查记录.txt。
+完整绘图提示词：output/imagegen/特殊地格与战场_绘图说明.txt。
+
+追加：恢复特殊地格底色
+- Assets/Scripts/GameBoard/SlotController.cs：沿用 RefreshSpecialGridIcon，同步显示底色与图标；冻结蓝、高塔红、中毒绿、陷阱黄，底色 alpha 0.45；Boss 预警沿用红色 alpha 0.75；清除效果后隐藏底色，取消预警后恢复当前地格底色。
+- Assets/Prefab/Slot.prefab：增加 SpecialGridBackground 子 SpriteRenderer，复用原有 Square.png，局部尺寸 1.8×2.65、Front/order 0，置于图标与卡牌下层。
+- 保留原有边框尺寸、碰撞体、卡牌缩放和游戏数值。共用预制体覆盖普通/精英/Boss 战斗。
+- 验证：四种地格图标及底色、预警覆盖/恢复、清除隐藏均通过；15个运行格子绑定正确，Console 无错误；停止测试后已恢复15个运行数据资产，项目文件测试前后哈希一致。
+- 截图：output/imagegen/特殊地格底色_普通战斗效果.png；四类与预警验证预览.png 为仅在播放模式临时排列的检查画面，未保存进场景。

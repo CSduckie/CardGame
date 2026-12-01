@@ -1,0 +1,12 @@
+Purpose: obtain a screenshot older than the current illustrated-card version.
+Historical source: a04353b677e861c5195d7c917bb3b0e540b25d7c
+Commit date: 2026-09-04T06:33:02-04:00
+Commit title: snapshot: before map card inventory UI
+Source exported with git archive into project-a04353b. The live project has not been reverted.
+Capture is newly rendered from historical source, not an archival image captured on the commit date.
+The historical gameplay scripts, card data, sprites, scenes and prefab artwork remain from that commit.
+Environment adjustment: package manifest Unity MCP local path updated from unavailable D:/unity-mcp-beta/MCPForUnity to existing E:/DownLoad/unity-mcp-beta/unity-mcp-beta/MCPForUnity.
+Added Assets/Editor/LegacyScreenshotCapture.cs only in the isolated export to drive the original New Game / room event / card drag / End Turn actions and ScreenCapture.
+Unity editor: E:/6000.2.12f1/Editor/Unity.exe
+Render target: 1920x1080, captured with supersampling factor 2 for a 3840x2160 PNG.
+No image generation, image compositing, or substituted modern art is used for this screenshot.

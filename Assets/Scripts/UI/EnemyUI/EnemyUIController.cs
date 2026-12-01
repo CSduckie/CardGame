@@ -24,6 +24,22 @@ public class EnemyUIController : MonoBehaviour
     //初始化所有UI
     public void InitializeEnemyUI()
     {
+        //每次进入战斗时，从当前敌人数据刷新图标并保持原始比例。
+        enemyImage.sprite = enemyController.enemyData.enemyImage;
+        enemyImage.preserveAspect = true;
+        enemyImage.color = Color.white;
+        enemyImage.enabled = enemyImage.sprite != null;
+        //按当前头像比例填满正方形裁切区域，避免图片拉伸或留白。
+        var portraitAspect = enemyImage.GetComponent<AspectRatioFitter>();
+        if (portraitAspect != null && enemyImage.sprite != null)
+        {
+            portraitAspect.aspectRatio = enemyImage.sprite.rect.width / enemyImage.sprite.rect.height;
+        }
+        if (enemyImage.sprite == null)
+        {
+            Debug.LogWarning($"敌人数据 {enemyController.enemyData.name} 未配置 enemyImage。", enemyController.enemyData);
+        }
+
         enemyHealthGreenBar.fillAmount = 1;
         enemyHealthOrangeBar.fillAmount = 0;
         enemyHealthRedBar.fillAmount = 0;

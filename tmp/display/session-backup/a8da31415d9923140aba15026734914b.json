@@ -1,0 +1,1 @@
+{"MonoBehaviour":{"m_Enabled":true,"m_EditorHideFlags":0,"m_Name":"BossData","m_EditorClassIdentifier":"Assembly-CSharp::EnemyDataSO","enemyImage":{"fileID":21300000,"guid":"50c4287b7dd456943afce23b297830b2","type":3},"enemyType":2,"health":200.0,"specialGridCount":7,"specialGridTypes":-1}}

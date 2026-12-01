@@ -72,7 +72,7 @@ public class GameBoardController : MonoBehaviour
             _card.transform.SetParent(targetSlot.transform);
             _card.transform.localPosition = Vector3.zero;
             _card.transform.localRotation = Quaternion.identity;
-            _card.transform.localScale = Vector3.one * 1.1f;
+            _card.transform.localScale = Vector3.one * _card.slotScale;
 
             //在正确更新了父子关系后，执行卡牌的每个Effect的OnTurnEnd效果
             _card.CardOnTurnEndEffect(_card);

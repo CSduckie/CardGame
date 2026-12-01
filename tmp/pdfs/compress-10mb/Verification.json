@@ -1,0 +1,126 @@
+{
+  "all_passed": true,
+  "limit_bytes": 10000000,
+  "files": [
+    {
+      "file": "E:\\Portfolio-Card-Clone\\output\\pdf\\under_10MB\\项目1_Severed_Intelligence_10MB以内.pdf",
+      "source_pages": [
+        1,
+        11
+      ],
+      "pages": 11,
+      "bytes": 8121955,
+      "decimal_MB": 8.122,
+      "image_width": 3508,
+      "jpeg_quality": 90,
+      "links": [
+        "https://youtu.be/F0ZJEMxpiGs"
+      ],
+      "all_pages_rendered": true,
+      "within_10MB": true
+    },
+    {
+      "file": "E:\\Portfolio-Card-Clone\\output\\pdf\\under_10MB\\项目2_LiDAR_Like_10MB以内.pdf",
+      "source_pages": [
+        12,
+        17
+      ],
+      "pages": 6,
+      "bytes": 8446893,
+      "decimal_MB": 8.447,
+      "image_width": 3508,
+      "jpeg_quality": 95,
+      "links": [
+        "https://youtu.be/CRXhf8j0rxo"
+      ],
+      "all_pages_rendered": true,
+      "within_10MB": true
+    },
+    {
+      "file": "E:\\Portfolio-Card-Clone\\output\\pdf\\under_10MB\\项目3_Duck_Legion_10MB以内.pdf",
+      "source_pages": [
+        18,
+        23
+      ],
+      "pages": 6,
+      "bytes": 7002359,
+      "decimal_MB": 7.002,
+      "image_width": 3508,
+      "jpeg_quality": 95,
+      "links": [
+        "https://youtu.be/44X4h9zcTb0"
+      ],
+      "all_pages_rendered": true,
+      "within_10MB": true
+    },
+    {
+      "file": "E:\\Portfolio-Card-Clone\\output\\pdf\\under_10MB\\项目4_Life_in_the_Mirror_10MB以内.pdf",
+      "source_pages": [
+        24,
+        30
+      ],
+      "pages": 7,
+      "bytes": 5755854,
+      "decimal_MB": 5.756,
+      "image_width": 3508,
+      "jpeg_quality": 95,
+      "links": [],
+      "all_pages_rendered": true,
+      "within_10MB": true
+    },
+    {
+      "file": "E:\\Portfolio-Card-Clone\\output\\pdf\\under_10MB\\项目1+2_10MB以内.pdf",
+      "source_pages": [
+        1,
+        17
+      ],
+      "pages": 17,
+      "bytes": 9086147,
+      "decimal_MB": 9.086,
+      "image_width": 3508,
+      "jpeg_quality": 75,
+      "links": [
+        "https://youtu.be/F0ZJEMxpiGs",
+        "https://youtu.be/CRXhf8j0rxo"
+      ],
+      "all_pages_rendered": true,
+      "within_10MB": true
+    },
+    {
+      "file": "E:\\Portfolio-Card-Clone\\output\\pdf\\under_10MB\\项目3+4_10MB以内.pdf",
+      "source_pages": [
+        18,
+        30
+      ],
+      "pages": 13,
+      "bytes": 9101428,
+      "decimal_MB": 9.101,
+      "image_width": 3508,
+      "jpeg_quality": 90,
+      "links": [
+        "https://youtu.be/44X4h9zcTb0"
+      ],
+      "all_pages_rendered": true,
+      "within_10MB": true
+    },
+    {
+      "file": "E:\\Portfolio-Card-Clone\\output\\pdf\\under_10MB\\项目1-4_合并版_10MB以内.pdf",
+      "source_pages": [
+        1,
+        30
+      ],
+      "pages": 30,
+      "bytes": 9695958,
+      "decimal_MB": 9.696,
+      "image_width": 2800,
+      "jpeg_quality": 72,
+      "links": [
+        "https://youtu.be/F0ZJEMxpiGs",
+        "https://youtu.be/CRXhf8j0rxo",
+        "https://youtu.be/44X4h9zcTb0"
+      ],
+      "all_pages_rendered": true,
+      "within_10MB": true
+    }
+  ]
+}

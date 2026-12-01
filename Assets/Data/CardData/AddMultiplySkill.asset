@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: AddMultiplySkill
   m_EditorClassIdentifier: Assembly-CSharp::CardDataSO
   cardName: AddValue
-  cardImage: {fileID: 21300000, guid: bf214a40e48f5434dbda994699fdb589, type: 3}
+  cardImage: {fileID: 7856817907548198872, guid: 7f4cb4f260d67594ca24f2048a7aeffe, type: 3}
   cardType: 1
   isMultiply: 0
   Attack: 2

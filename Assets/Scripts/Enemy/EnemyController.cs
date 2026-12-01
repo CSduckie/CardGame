@@ -19,7 +19,6 @@ public class EnemyController : MonoBehaviour
 //        Debug.Log("敌人血量：" + currentHealth);
         enemyUI.enemyController = this;
         enemyUI.InitializeEnemyUI();
-        enemyUI.enemyImage.sprite = enemyData.enemyImage;
     }
 
     public void TakeDamage(float damage)

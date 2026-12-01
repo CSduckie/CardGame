@@ -1,0 +1,37 @@
+        for (int column = 0; column < mapConfig.roomBluePrints.Count ; column ++)
+        {
+            var blueprint = mapConfig.roomBluePrints[column];
+
+            var amount = Random.Range(blueprint.min,blueprint.max);
+
+            var startHeight = screenHeight / 2 - screenHeight / (amount +1);
+
+            generatePoint = new Vector3(-screenWidth/2 + border + columnWidth * column, startHeight , z : 0);
+
+            var newPosition = generatePoint;
+
+            //创建当前列的房间列表
+            List<Room> currentColumnRooms = new();
+
+            //当前列内的房间Y的间隔
+            var roomGapY = screenHeight / (amount + 1);
+
+            //列内行循环生成具体房间
+            for(int i = 0; i < amount; i ++)
+            {
+                //判断是不是最后一个列，如果是则不作偏移
+                if(column == mapConfig.roomBluePrints.Count - 1)
+                {
+                    newPosition.x = screenWidth / 2 - border * 2;
+                }
+                else if(column != 0)
+                {
+                    newPosition.x = generatePoint.x + Random.Range(-columnWidth/3,columnWidth/3);
+                }
+
+                newPosition.y = startHeight - roomGapY * i;
+                //生成房间
+                var room = Instantiate(roomPrefab, newPosition ,Quaternion.identity, transform);
+
+                //先通过本地方法随机一个Type
+                RoomType newType = GetRandomRoomType(mapConfig.roomBluePrints[column].roomType);

@@ -1,0 +1,1 @@
+{"MonoBehaviour":{"m_Enabled":true,"m_EditorHideFlags":0,"m_Name":"Commander","m_EditorClassIdentifier":"Assembly-CSharp::CardDataSO","cardName":"Commander","cardImage":{"fileID":-6264539959645094324,"guid":"b6f76681302984049a7619a2e811b8ef","type":3},"cardType":0,"isMultiply":true,"Attack":1,"health":1,"cost":2,"effects":[],"description":"This is a Commander"}}

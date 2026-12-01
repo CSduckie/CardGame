@@ -113,9 +113,11 @@ public class CardDeck : MonoBehaviour
             {
                 CardTransform cardTransform = layoutManager.GetCardTransform(i, handCardObjectList.Count);
 
+                currentCard.currentSequence?.Kill();
+                currentCard.transform.DOKill();
                 currentCard.isAnimating = true;
 
-                currentCard.transform.DOScale(Vector3.one, 0.2f).SetDelay(_delay).onComplete = () =>
+                currentCard.transform.DOScale(Vector3.one * currentCard.handScale, 0.2f).SetDelay(_delay).onComplete = () =>
                 {
                     currentCard.transform.DOMove(cardTransform.pos, 0.5f).onComplete = () =>currentCard.isAnimating = false;
                     currentCard.transform.DORotateQuaternion(cardTransform.rotation, 0.5f);

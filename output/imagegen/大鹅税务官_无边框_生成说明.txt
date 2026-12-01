@@ -1,0 +1,12 @@
+编辑方式：内置 image_gen 图像工具。
+原图：output/imagegen/大鹅税务官_卡面_v1.png。
+导入资源：Assets/Art/AI Asset/大鹅税务官.png。
+处理内容：去掉卡框、数值圆框、顶部星标和底部名称栏，保留税务官与紫色背景。
+Unity 设置：Sprite Single，PPU 512，Bilinear，Clamp，Full Rect，Max Size 2048，无压缩，无 Mip Maps。
+
+完整编辑提示词：
+Edit the provided goose tax collector card image. ONLY remove the card template and framing, producing the central illustration as a standalone portrait image for a Unity Sprite.
+
+Preserve the exact SAME goose tax collector character: white curved long neck, elongated orange beak, stern eye and expression, black/cobalt official hat with the red feather, black and red robe with blue/gold trim, raised stamp in one hand, open ledger in the other, belt and coin pouch. Preserve this character's existing design, pose, face, proportions, linework, flat colors and paper grain as faithfully as possible. Do not redesign, do not add or remove accessories.
+
+Completely REMOVE every part of the surrounding card UI: orange ornamental frame and flourishes, all black margin/frame areas, blue/gold outer border, upper-left ivory stat circle, top star, and bottom name plaque. None of those decorative/card UI elements should remain. Keep the purple textured background that is behind the character, seamlessly extending that SAME purple field across the whole rectangular canvas where the frame was removed. The subject should occupy most of the picture with a small natural breathing margin around the hat, stamp, ledger and visible robe. Preserve the existing three-quarter/waist-up crop; do not invent legs or new anatomy. Portrait format, edge-to-edge purple illustrated background, no border, no circles, no panels, no text, no labels, no watermark. Opaque image, not transparent. This is a surgical frame-removal edit, not a new character generation.

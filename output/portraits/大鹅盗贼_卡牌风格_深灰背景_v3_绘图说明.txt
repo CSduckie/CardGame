@@ -1,0 +1,14 @@
+工具：内置 image_gen，precise-object-edit，单一目标局部背景颜色编辑。
+编辑目标：E:/Portfolio-Card-Clone/output/portraits/大鹅盗贼_卡牌风格_v2.png
+实际通过 referenced_image_paths 传入上述目标。
+输出：output/portraits/大鹅盗贼_卡牌风格_深灰背景_v3.png
+原生文件：C:/Users/cs200/.codex/generated_images/01a1c957-cbaf-7b82-86d7-45ab7a0f20f2/exec-bb997a48-0865-4566-b5b4-e76ba5a8b477.png
+变更：背景由暗红改为深炭灰（目标#292B2F）；保留鹅、尖兜帽、红围巾、手、钱袋、匕首、平涂配色和细线条。未覆盖旧图，未改Unity或PDF。
+
+实际提示词：
+Use case: precise-object-edit.
+Edit the supplied square goose-thief artwork. Change ONLY the background color.
+
+Replace every exposed burgundy-red BACKGROUND area behind the character with one perfectly uniform opaque dark charcoal gray, exact target hex #292B2F (RGB 41, 43, 47). All exterior background regions, including the corners and narrow gaps around the hood, beak, red scarf, wings and coin bag, must share this same charcoal. No gradients, texture, vignetting, glow or new scenery in the background.
+
+Everything belonging to the character is an invariant and must remain visually unchanged: exact original face and sly eyes, orange elongated beak, ivory white long neck and both hands, pointed slate-blue hood, slate-blue cloak, the red scarf and its red color, gold clasp, brown coin bag with coins, dagger and handle, belt buckle, black negative-space shadows, very thin hand-drawn black lines, all silhouettes and precise pose. Do NOT mistake the red SCARF for background. Do not redraw, restyle, move, scale, crop or change the character. Keep the square 1:1 canvas and original framing, all object positions and edges. No frame, text, logos, numbers or UI. This is a background-only color replacement.

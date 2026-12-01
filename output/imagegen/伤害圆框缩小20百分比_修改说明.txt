@@ -1,0 +1,7 @@
+伤害圆框缩小 20%
+- Assets/Prefab/Card.prefab：AttackIcon、ValueBadgeBorder、ValueBadgeFill 的局部缩放乘0.8，分别为0.608、0.56、0.496。
+- Assets/Prefab/CardTemplet.prefab：ValueBadgeOutline、ValueBadgeBorder、ValueBadgeFill 的尺寸乘0.8，分别为84×84、77.6×77.6、68.8×68.8。
+- 保留圆心位置与上次调整后的文字缩放0.9；未修改脚本。
+- 已检查实际战斗与牌库画面，包括1位、2位数字及+12/X12；两位数显示较紧凑，均可辨认。
+- 两位数排版检查截图使用临时显示值，只用于检查文字边界；实际战斗效果截图使用游戏原始数值。
+- 验证后恢复15个运行数据资产，项目文件播放前后哈希一致。

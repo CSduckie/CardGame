@@ -1,0 +1,5 @@
+Cold color/icon, warning override/restore, clear PASS
+Tower color/icon, warning override/restore, clear PASS
+Posion color/icon, warning override/restore, clear PASS
+Trap color/icon, warning override/restore, clear PASS
+All 15 prefab background references PASS

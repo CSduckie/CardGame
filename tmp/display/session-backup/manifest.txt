@@ -1,0 +1,53 @@
+d8e2f82de9ba11e41be308d8c752e6cf|Assets/Data/Card Effect/AddaddValueEffect.asset|False
+4b348aae6cc060245b6065be09cbf1e9|Assets/Data/Card Effect/AddMultiplyValueEffect.asset|False
+8e26ae853e39ee24a883090552edf32a|Assets/Data/Card Effect/ChangeIsMultiplyEffect.asset|False
+1fc7ae37e5aaf4446b0a9baf988de004|Assets/Data/Card Effect/CleanSpecialGridEffect.asset|False
+080211ef5a6864440839243853eddb60|Assets/Data/Card Effect/FarmerLegionEffect.asset|False
+9dd11516c364b7f4b83cfc3d6112dc41|Assets/Data/Card Effect/IgnoreModifierEffect.asset|False
+6b3c378d273d2884a954eb709e2c7442|Assets/Data/Card Effect/IgnoreSloteffectEffect.asset|False
+51a683d67231dc14b8b4d52c97dbfabc|Assets/Data/Card Effect/LastColumnChangeValueEffect.asset|False
+ac4aa75d9e2b95645a92497ff8e4ff2b|Assets/Data/Card Effect/LoneRangerEffect.asset|False
+fdafc3f7397a7ac479265336a934a987|Assets/Data/Card Effect/MoveAddValueEffect.asset|False
+2b7371bcb64033c43974bc13441b0413|Assets/Data/Card Effect/OtherCardsDieAddValueEffect.asset|False
+802330c448e899a48b0b792eb8cd2423|Assets/Data/Card Library/NewGame Library.asset|False
+771b40f68ee0ad143a90c9d5e60bf88f|Assets/Data/Card Library/Player Hold Library.asset|False
+9022a0c41448c2645b5500496ed83db7|Assets/Data/CardData/AddMultiplySkill.asset|False
+b38c0587f1b215d4eb9049bcdec8cfbf|Assets/Data/CardData/AddValueSkill.asset|False
+c14d191b161f748489da67d54bf01d33|Assets/Data/CardData/Soldier/Archer.asset|False
+15d65b15638643a4192fb639a43c190b|Assets/Data/CardData/Soldier/Berserker.asset|False
+1a712b3323d5bab45bd8644aba92cc0d|Assets/Data/CardData/Soldier/Bomber.asset|False
+900678c32990ac64faf9c22e2ff9d0ab|Assets/Data/CardData/Soldier/Commander.asset|False
+9310c8749344ab844b951031c3a7f1b1|Assets/Data/CardData/Soldier/Farmer.asset|False
+a296d6a9e63dc064f9c0b0f0c5b902c1|Assets/Data/CardData/Soldier/Knight.asset|False
+4a537a109b1272c42a8e94d2cb8a7ca6|Assets/Data/CardData/Soldier/LoneRanger.asset|False
+bdf9f54fea7c69d459972e4347cd7667|Assets/Data/CardData/Soldier/Minister.asset|False
+23871ad5e9b50ac4bb3e72e94fde6533|Assets/Data/CardData/Soldier/Samurai.asset|False
+4d499b938e7e285488b20cf20904288c|Assets/Data/CardData/Soldier/Sapper.asset|False
+a8da31415d9923140aba15026734914b|Assets/Data/Enemy Data/BossData.asset|False
+f24bd4b1632b43940a3c0d2772d6e0a3|Assets/Data/Enemy Data/MinorEnemy1Data.asset|False
+d3338f373677f5f4caf32f062d2cd9b3|Assets/Data/Enemy Data/Theft Enemy Data.asset|False
+5ac301bc2f9abd64d9ef2fecb2184689|Assets/Data/Events/AfterRoomLoaded Event.asset|False
+2820f773b2a56764fa0cd50d350d2e29|Assets/Data/Events/DiscardCard Event.asset|False
+f6cadc61fde58f648833c9bdd65bfde9|Assets/Data/Events/LoadMap Event.asset|False
+79efee043c31d334f8a27f04a7e5f402|Assets/Data/Events/LoadMenu Event.asset|False
+abe67643740f70d40864f0450967cf6e|Assets/Data/Events/LoadRoom Event.asset|False
+52444dacb345c8b4c8eb8cf1b0c3d2da|Assets/Data/Events/NewGame Event.asset|False
+894d80f3513bb114d98eca27d4e12504|Assets/Data/Events/TurnBase/EnemyTurnBegin.asset|False
+2bf9f57969b225a42aeebbbf64efafb9|Assets/Data/Events/TurnBase/EnemyTurnEnd.asset|False
+fa006c7979a4cc74590a7f2a62bc7414|Assets/Data/Events/TurnBase/Game Lost Event.asset|False
+d9c155a51f68f084f85cb2e9815443b9|Assets/Data/Events/TurnBase/GameEnd.asset|False
+8ce2e7258260fe643ac88f24301f187f|Assets/Data/Events/TurnBase/GameStart.asset|False
+36e216ce613577742ad681812c6ddf9e|Assets/Data/Events/TurnBase/PlayerTurnBegin.asset|False
+a6aa631821bf1eb4dae2b961cec1e0bf|Assets/Data/Events/TurnBase/PlayerTurnEnd.asset|False
+acbe6824f0625ef42b9143c90bc39c4b|Assets/Data/Events/UpdateRoom Event.asset|False
+4ad5b3df69f12c64d99041dbbf440823|Assets/Data/Item Data/FarmerLegionSO.asset|False
+ce7c0cb7ec897884c99ec402b63c8a29|Assets/Data/Item Library/NewGameItem Library.asset|False
+0eee3ea6e937fc74db87c7a8d1a4bc26|Assets/Data/Item Library/PlayerCurrent Library.asset|False
+5575ef04cf53ffc4c9a3ffcb8148013c|Assets/Data/Player/GameBoardData.asset|False
+de80986ab04b82946aea3dc5d68bc00d|Assets/Data/RoomData/Boss.asset|False
+e716264aff176da4683c18cb6bcfe2c9|Assets/Data/RoomData/EliteEnemy.asset|False
+53a946f680acd174894044df82548fa8|Assets/Data/RoomData/MinorEnemy.asset|False
+c768930c960da8e419b7b04102939358|Assets/Data/RoomData/Reward.asset|False
+4434069e2b1f0a147b1ef31a1935e4f9|Assets/Data/RoomData/Shop.asset|False
+fb9a6723b2436b544a980f881557d726|Assets/Data/Settings/MapConfig.asset|False
+2256d143f3570554685983a31fb23451|Assets/Data/Settings/MapLayoutSO.asset|False

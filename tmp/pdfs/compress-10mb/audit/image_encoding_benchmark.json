@@ -1,0 +1,928 @@
+{
+  "source": "E:\\Portfolio-Card-Clone\\output\\pdf\\projects_updated_links\\项目1-4_链接更新.pdf",
+  "sources": [
+    {
+      "file": "项目1-4_链接更新.pdf",
+      "bytes": 93154576,
+      "pages": 30
+    },
+    {
+      "file": "项目1_Severed_Intelligence_链接更新.pdf",
+      "bytes": 31507872,
+      "pages": 11
+    },
+    {
+      "file": "项目2_LiDAR_Like_链接更新.pdf",
+      "bytes": 22938244,
+      "pages": 6
+    },
+    {
+      "file": "项目3_Duck_Legion_链接更新.pdf",
+      "bytes": 22326712,
+      "pages": 6
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [
+        {
+          "uri": "https://youtu.be/F0ZJEMxpiGs",
+          "rect": [
+            491.0,
+            101.0,
+            712.0,
+            118.5
+          ]
+        }
+      ],
+      "images": [
+        {
+          "name": "FormXob.6a1ae606ff4114a37a7741e44c8fb2c5.png",
+          "width": 442,
+          "height": 35,
+          "mode": "RGB",
+          "source_image_bytes": 6122
+        },
+        {
+          "name": "KSPX1.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 4584903
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX2.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 3479714
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX3.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 3126136
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX4.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 2493175
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX5.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 2454059
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX6.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 2246736
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX7.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 2227287
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX8.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 1761540
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX9.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 1807381
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX10.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 1648489
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX11.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 1309699
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [
+        {
+          "uri": "https://youtu.be/CRXhf8j0rxo",
+          "rect": [
+            177.5,
+            201.0,
+            390.0,
+            218.5
+          ]
+        }
+      ],
+      "images": [
+        {
+          "name": "FormXob.cc2a418bae84b434a9efc2e687a4d87e.png",
+          "width": 425,
+          "height": 35,
+          "mode": "RGB",
+          "source_image_bytes": 1736
+        },
+        {
+          "name": "KSPX12.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 4577559
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX13.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 3365535
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX14.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 4485632
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX15.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 3905840
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX16.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 5397708
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX17.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 988473
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [
+        {
+          "uri": "https://youtu.be/44X4h9zcTb0",
+          "rect": [
+            472.0,
+            321.5,
+            694.5,
+            339.0
+          ]
+        }
+      ],
+      "images": [
+        {
+          "name": "FormXob.9e0ace8258339d62ed262ef068e0cbc4.png",
+          "width": 445,
+          "height": 35,
+          "mode": "RGB",
+          "source_image_bytes": 3353
+        },
+        {
+          "name": "KSPX18.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 2534369
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX19.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 2114925
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX20.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 4208968
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX21.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 4890526
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX22.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 4611697
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX23.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 3531939
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX24.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 2097218
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX25.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 1741017
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX26.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 2826387
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX27.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 2108210
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX28.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 1818133
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX29.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 2852112
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "mediabox": [
+        0.0,
+        0.0,
+        1754.0,
+        620.0
+      ],
+      "uris": [],
+      "images": [
+        {
+          "name": "KSPX30.png",
+          "width": 3508,
+          "height": 1240,
+          "mode": "RGBA",
+          "source_image_bytes": 1977321
+        }
+      ]
+    }
+  ],
+  "variants": {
+    "q85_sub0": {
+      "quality": 85,
+      "subsampling": 0,
+      "total_jpeg_bytes": 24491286,
+      "page_jpeg_bytes": [
+        1081309,
+        1313983,
+        770658,
+        765458,
+        916225,
+        698961,
+        665788,
+        607544,
+        614459,
+        552265,
+        360852,
+        1128736,
+        1183011,
+        1347617,
+        1251815,
+        1437950,
+        530486,
+        612692,
+        1004668,
+        944692,
+        943092,
+        910357,
+        862078,
+        542531,
+        670200,
+        683132,
+        489590,
+        409688,
+        651339,
+        540110
+      ],
+      "groups": {
+        "project1": 8347502,
+        "project2": 6879615,
+        "project3": 5277579,
+        "project4": 3986590,
+        "projects1_2": 15227117,
+        "projects3_4": 9264169,
+        "all": 24491286
+      }
+    },
+    "q85_sub2": {
+      "quality": 85,
+      "subsampling": 2,
+      "total_jpeg_bytes": 19133229,
+      "page_jpeg_bytes": [
+        829990,
+        1081566,
+        587227,
+        595283,
+        713747,
+        534264,
+        507561,
+        500236,
+        507007,
+        453153,
+        280014,
+        838579,
+        987942,
+        998902,
+        960681,
+        1035748,
+        376169,
+        490210,
+        824372,
+        735090,
+        707292,
+        689259,
+        625938,
+        438845,
+        601113,
+        605922,
+        379419,
+        326020,
+        505961,
+        415719
+      ],
+      "groups": {
+        "project1": 6590048,
+        "project2": 5198021,
+        "project3": 4072161,
+        "project4": 3272999,
+        "projects1_2": 11788069,
+        "projects3_4": 7345160,
+        "all": 19133229
+      }
+    },
+    "q80_sub0": {
+      "quality": 80,
+      "subsampling": 0,
+      "total_jpeg_bytes": 20909372,
+      "page_jpeg_bytes": [
+        922789,
+        1138790,
+        654501,
+        652175,
+        787860,
+        595214,
+        562356,
+        506673,
+        512481,
+        460736,
+        304217,
+        968183,
+        1038605,
+        1151709,
+        1074650,
+        1239126,
+        451516,
+        524856,
+        879395,
+        802073,
+        794222,
+        767189,
+        736669,
+        459237,
+        575962,
+        586593,
+        411793,
+        345928,
+        548262,
+        455612
+      ],
+      "groups": {
+        "project1": 7097792,
+        "project2": 5923789,
+        "project3": 4504404,
+        "project4": 3383387,
+        "projects1_2": 13021581,
+        "projects3_4": 7887791,
+        "all": 20909372
+      }
+    },
+    "q80_sub2": {
+      "quality": 80,
+      "subsampling": 2,
+      "total_jpeg_bytes": 16523239,
+      "page_jpeg_bytes": [
+        714448,
+        947901,
+        502549,
+        512685,
+        621086,
+        460755,
+        434790,
+        424482,
+        430467,
+        384341,
+        238444,
+        725158,
+        870316,
+        863874,
+        836538,
+        896809,
+        328125,
+        424814,
+        727189,
+        629038,
+        603916,
+        588459,
+        539682,
+        377449,
+        522755,
+        527107,
+        322737,
+        278221,
+        431985,
+        357119
+      ],
+      "groups": {
+        "project1": 5671948,
+        "project2": 4520820,
+        "project3": 3513098,
+        "project4": 2817373,
+        "projects1_2": 10192768,
+        "projects3_4": 6330471,
+        "all": 16523239
+      }
+    },
+    "q75_sub0": {
+      "quality": 75,
+      "subsampling": 0,
+      "total_jpeg_bytes": 18415446,
+      "page_jpeg_bytes": [
+        810995,
+        1011964,
+        576574,
+        573652,
+        698328,
+        524965,
+        495745,
+        441944,
+        446620,
+        403152,
+        268614,
+        852104,
+        929654,
+        1011568,
+        945810,
+        1094827,
+        396201,
+        463700,
+        784414,
+        702407,
+        691150,
+        668624,
+        647553,
+        402675,
+        513755,
+        520198,
+        359069,
+        303167,
+        477997,
+        398020
+      ],
+      "groups": {
+        "project1": 6252553,
+        "project2": 5230164,
+        "project3": 3957848,
+        "project4": 2974881,
+        "projects1_2": 11482717,
+        "projects3_4": 6932729,
+        "all": 18415446
+      }
+    },
+    "q75_sub2": {
+      "quality": 75,
+      "subsampling": 2,
+      "total_jpeg_bytes": 14644871,
+      "page_jpeg_bytes": [
+        628638,
+        848930,
+        445796,
+        456180,
+        555559,
+        410481,
+        385983,
+        373041,
+        377583,
+        338432,
+        210998,
+        640329,
+        782126,
+        764422,
+        743345,
+        795551,
+        292000,
+        376541,
+        652948,
+        553465,
+        527872,
+        515491,
+        476500,
+        333009,
+        467619,
+        469879,
+        283248,
+        245365,
+        379627,
+        313913
+      ],
+      "groups": {
+        "project1": 5031621,
+        "project2": 4017773,
+        "project3": 3102817,
+        "project4": 2492660,
+        "projects1_2": 9049394,
+        "projects3_4": 5595477,
+        "all": 14644871
+      }
+    }
+  },
+  "elapsed_seconds": 13.33,
+  "overlay_policy": "Preserve original compressed 35px-high overlay patches losslessly; totals corrected to include original patch bytes."
+}

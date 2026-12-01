@@ -5,13 +5,12 @@ public class BossController : EnemyController
 {
     [Header("起始点攻击")]
     [Min(1)] public int attackInterval = 2;
-    public Color warningColor = new Color(1f, 0f, 0f, 0.75f);
 
     public int playerTurnCount { get; private set; }
     public bool isStartingPointAttackArmed { get; private set; }
 
     private GamePlayPanel gamePlayPanel;
-    private readonly Dictionary<SlotController, Color> originalSlotColors = new();
+    private readonly List<SlotController> warningSlots = new();
 
     public override void SetUpEnemy()
     {
@@ -144,32 +143,22 @@ public class BossController : EnemyController
                 continue;
             }
 
-            SpriteRenderer slotRenderer = slot.GetComponent<SpriteRenderer>();
-            if (slotRenderer == null)
-            {
-                continue;
-            }
-
-            originalSlotColors[slot] = slotRenderer.color;
-            slotRenderer.color = warningColor;
+            warningSlots.Add(slot);
+            slot.SetStartingPointWarning(true);
         }
     }
 
     private void ClearStartingPointWarning()
     {
-        foreach (KeyValuePair<SlotController, Color> slotColor in originalSlotColors)
+        foreach (SlotController slot in warningSlots)
         {
-            if (slotColor.Key != null)
+            if (slot != null)
             {
-                SpriteRenderer slotRenderer = slotColor.Key.GetComponent<SpriteRenderer>();
-                if (slotRenderer != null)
-                {
-                    slotRenderer.color = slotColor.Value;
-                }
+                slot.SetStartingPointWarning(false);
             }
         }
 
-        originalSlotColors.Clear();
+        warningSlots.Clear();
     }
 
     private GameBoardController GetGameBoard()

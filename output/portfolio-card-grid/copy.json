@@ -1,0 +1,23 @@
+{
+  "cards": [
+    {"id":"01","name":"农民","english":"Farmer","file":"农民.png","kind":"角色卡 · 加法型","value":"1","valueLabel":"基础加法值","heading":"同伴集结增益","body":"每次部署农民时，重新计算集结加成。\n场上每有一名其他农民，\n每张农民便获得 1 点额外数值。"},
+    {"id":"02","name":"骑士","english":"Knight","file":"骑士.png","kind":"角色卡 · 加法型","value":"3","valueLabel":"基础加法值","heading":"基础伤害支柱","body":"提供 3 点基础加算数值。\n配合列修正与倍率卡，\n构成军团的基础伤害来源。"},
+    {"id":"03","name":"弓箭手","english":"Archer","file":"弓箭手.png","kind":"角色卡 · 加法型","value":"2","valueLabel":"基础加法值","heading":"协同转为倍率","body":"部署时，若右侧紧邻格已有卡牌，\n自身转为倍率型；否则保持加法型。\n该条件仅在部署时判断。"},
+    {"id":"04","name":"武士","english":"Samurai","file":"武士.png","kind":"角色卡 · 加法型","value":"2","valueLabel":"基础加法值","heading":"逐格推进成长","body":"每次成功向右推进，积累 1 点成长。\n成长会在后续推进中计入数值。\n被冻结而未移动时，不触发成长。"},
+    {"id":"05","name":"狂战士","english":"Berserker","file":"狂战士.png","kind":"角色卡 · 加法型","value":"12","valueLabel":"基础加法值","heading":"稳定高额输出","body":"拥有 12 点基础加算数值。\n不受列数值修正与特殊地格影响。\n仍会受到敌人能力干扰。"},
+    {"id":"06","name":"爆破手","english":"Bomber","file":"爆破手.png","kind":"角色卡 · 加法型","value":"0","valueLabel":"基础加法值","heading":"终点概率爆发","body":"抵达最后一列时，\n60% 概率增加 5～9 点当前数值，\n40% 概率直接离场。\n自身不受列修正与特殊地格影响。"},
+    {"id":"07","name":"大臣","english":"Minister","file":"大臣.png","kind":"角色卡 · 倍率型","value":"1","valueLabel":"基础倍率贡献","heading":"同伴阵亡成长","body":"其他场上卡牌触发阵亡效果时，\n自身积累 1 点成长。\n成长在后续推进中提高倍率贡献。"},
+    {"id":"08","name":"工兵","english":"Sapper","file":"士兵.png","kind":"角色卡 · 加法型","value":"2","valueLabel":"基础加法值","heading":"清理地形转型","body":"自身免疫特殊地格效果。\n推进至特殊地格时，将其清除并转为倍率型；\n进入普通格后，恢复加法型。"},
+    {"id":"09","name":"指挥官","english":"Commander","file":"指挥官.png","kind":"角色卡 · 倍率型","value":"1","valueLabel":"基础倍率贡献","heading":"基础倍率支援","body":"为总倍率提供 1 点基础贡献。\n配合加法型卡牌，放大军团伤害。\n推进时可利用列修正提高倍率贡献。"},
+    {"id":"10","name":"独行侠","english":"Lone Ranger","file":"独行侠.png","kind":"角色卡 · 加法型","value":"6","valueLabel":"基础加法值","heading":"独列强化输出","body":"独占所在列时，基础数值由 6 变为 12。\n同列出现其他卡牌后，恢复为 6。\n仍会受到列修正与地格效果影响。"},
+    {"id":"11","name":"加算技能","english":"Additive Boost","file":"技能、框、背面/技能卡_加.png","kind":"技能卡 · 单次结算","value":"+10","valueLabel":"临时加法增益","heading":"补充基础伤害","body":"使用后，临时加法值增加 10，\n参与下一次伤害结算，结算后清零。\n技能卡使用后消耗。"},
+    {"id":"12","name":"倍率技能","english":"Multiplier Boost","file":"技能、框、背面/技能卡_倍数.png","kind":"技能卡 · 单次结算","value":"+2","valueLabel":"临时倍率增益","heading":"放大组合输出","body":"使用后，临时总倍率增加 2，\n参与下一次伤害结算，结算后清零。\n效果是倍率 +2，而非最终伤害翻倍。"}
+  ],
+  "grids": [
+    {"id":"01","name":"冻结地格","english":"FREEZE","file":"冻结.png","kind":"特殊地格","accent":"#33659A","heading":"跳过一次推进","body":"使卡牌冻结，跳过下一次向右推进。\n随后解除冻结，改变卡牌停留与组合的节奏。"},
+    {"id":"02","name":"高塔地格","english":"TOWER","file":"高塔.png","kind":"特殊地格","accent":"#A65738","heading":"当前数值 +2","body":"触发时，卡牌当前数值增加 2。\n加法卡与倍率卡都可以获得数值提升。"},
+    {"id":"03","name":"中毒地格","english":"POISON","file":"中毒.png","kind":"特殊地格","accent":"#47705D","heading":"当前数值减半","body":"触发时，卡牌当前数值减半，舍去小数。\n需要权衡推进路径带来的收益与损失。"},
+    {"id":"04","name":"陷阱地格","english":"TRAP","file":"陷阱.png","kind":"特殊地格","accent":"#835877","heading":"销毁卡牌，消耗陷阱","body":"触发后销毁卡牌，并清除陷阱。\n该格随后恢复为普通地格。"},
+    {"id":"05","name":"袭击预警","english":"BOSS WARNING","file":"袭击预警.png","kind":"首领预警状态","accent":"#AD4A3A","heading":"第一列即将被清空","body":"首领每两个玩家回合标记第一列。\n结束该回合时，在伤害结算前清除该列卡牌。"}
+  ]
+}

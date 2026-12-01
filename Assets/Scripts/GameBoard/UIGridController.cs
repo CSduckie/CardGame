@@ -65,31 +65,10 @@ public class UIGridController : MonoBehaviour
             {
                 if (index == i)
                 {
-                    currentSlot.isSpecial = true;
-
                     //随机一个格子类型
                     SpecialGridType randomType = GetRandomGridType(enemyCurrentLevel.enemyData.specialGridTypes);
                     Debug.Log("随机格子类型：" + randomType);
-
-                    switch(randomType)
-                    {
-                        case SpecialGridType.Cold:
-                            currentSlot.GetComponent<SpriteRenderer>().color = Color.blue;
-                            currentSlot.specialGridType = SpecialGridType.Cold;
-                            break;
-                        case SpecialGridType.Tower:
-                            currentSlot.GetComponent<SpriteRenderer>().color = Color.red;
-                            currentSlot.specialGridType = SpecialGridType.Tower;
-                            break;
-                        case SpecialGridType.Posion:
-                            currentSlot.GetComponent<SpriteRenderer>().color = Color.green;
-                            currentSlot.specialGridType = SpecialGridType.Posion;
-                            break;
-                        case SpecialGridType.Trap:
-                            currentSlot.GetComponent<SpriteRenderer>().color = Color.yellow;
-                            currentSlot.specialGridType = SpecialGridType.Trap;
-                            break;
-                    }
+                    currentSlot.SetSpecialGrid(randomType);
                 }
             }
         }
@@ -121,6 +100,13 @@ public class UIGridController : MonoBehaviour
     //使用本地方法随机选择特殊格子
     private SpecialGridType GetRandomGridType(SpecialGridType flags)
     {
+        // Inspector 的 Everything 保存为 -1，需要从四种有效地格中选择。
+        if ((int)flags == -1)
+        {
+            SpecialGridType[] allTypes = { SpecialGridType.Cold, SpecialGridType.Tower, SpecialGridType.Posion, SpecialGridType.Trap };
+            return allTypes[Random.Range(0, allTypes.Length)];
+        }
+
         string[] options = flags.ToString().Split(',');
 
         string randomOption = options[Random.Range(0, options.Length)];

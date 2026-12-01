@@ -1,0 +1,15 @@
+公鸡 Boss 角色图
+生成工具：内置 image_gen（非 CLI）
+输出：output/imagegen/公鸡Boss_角色图_v1.png
+原生输出：C:/Users/cs200/.codex/generated_images/01a1be65-9cf2-7b12-afa9-7f583cc5b1e1/exec-ab4988b3-fd0f-4b79-86a2-8ad2642401a9.png
+用途：卡牌游戏敌人角色插画；仅新增图像文件，尚未绑定游戏或更新 PDF。
+检查：单个公鸡角色，头冠、面部与武器清晰；无外框、无文本；不透明背景。
+最终提示词：
+Use case: stylized-concept.
+Asset type: standalone enemy character illustration for the existing duck tactical card game, suitable for both a portfolio and a square enemy portrait crop.
+Primary request: Draw ONE anthropomorphic adult ROOSTER BOSS, a formidable royal battlefield commander.
+Subject: unmistakable rooster anatomy: a large jagged scarlet comb fully visible above the head, red wattles, short strong golden pointed chicken beak, stern intelligent eye, cream neck feathers transitioning to dark glossy-looking but flat-colored black and deep teal body feathers. He wears broad, imposing ivory-and-antique-gold plate armor with bold black inset shapes and a deep crimson cloak. Use a few simple heraldic curved motifs in the armor, a dark belt, and a large practical war poleaxe held upright beside his shoulder; the weapon stays outside the face silhouette. His powerful wing-hands should feel consistent with the illustrated bird soldiers in this game's cards. Three-quarter pose, steady authoritative expression, an intimidating but charismatic final enemy. No human face.
+Style/medium: hand-inked European playing-card and storybook illustration matching the game's existing duck knight and goose tax collector art. Strong sweeping near-black contour lines, angular expressive silhouettes, large clean flat color areas, only one or two hard-edged shadow tones, restrained decorative gold details, very subtle old printed-paper grain within the paint. Saturated crimson, ivory, golden ochre and ink black on a muted cool backdrop. Simple readable facial shapes and costume silhouette at small game-avatar size. NO realistic rendering, no cinematic lighting, no painterly brushwork, no volumetric shading, no soft 3D gradients, no anime, no chibi, no pixel art.
+Composition/framing: vertical portrait, approximately 2:3 aspect ratio. A single centered upper-body-to-thigh figure fills most of the canvas. Keep the entire comb, head, beak and both shoulders inside the top square crop with comfortable 7 percent edge clearance; head in upper center, chest below. Slightly enlarge head for readable avatar identity. Show the weapon and holding wing clearly without letting them obscure the head. Bottom may end around upper thighs, matching a standalone character portrait.
+Scene/backdrop: simple solid muted dark desaturated teal-blue background with subtle paper texture, no environment.
+Constraints: illustration only, no card frame, no ornamental outer border, no circle, no label, no lettering, no numbers, no UI, no watermark, no extra characters. Flat opaque background.

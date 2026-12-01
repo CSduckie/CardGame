@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Knight
   m_EditorClassIdentifier: Assembly-CSharp::CardDataSO
   cardName: Knight
-  cardImage: {fileID: 21300000, guid: dc96d5dea11a16d44a4aca04318e8dab, type: 3}
+  cardImage: {fileID: 5509354157723993694, guid: 021322d3a20b2e748a296c7d861d97d0, type: 3}
   cardType: 0
   isMultiply: 0
   Attack: 3

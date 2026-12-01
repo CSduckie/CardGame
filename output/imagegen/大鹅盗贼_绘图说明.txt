@@ -1,0 +1,15 @@
+工具：内置 image_gen（built-in），新生成。
+生成原图：C:/Users/cs200/.codex/generated_images/01a1c957-cbaf-7b82-86d7-45ab7a0f20f2/exec-6ec24acc-2ff9-4a82-9a48-fdb2bb7a9f80.png
+输出：output/imagegen/大鹅盗贼_角色图_v1.png
+用途：公鸡Boss/大鹅盗贼新角色系列中的盗贼角色图，原头像框内可截取上方正方形区域。
+视觉检查：单一成年长颈白鹅，兜帽露出脸，钱袋与短匕首清晰，黑线平涂纸纹，暗紫灰底，无边框文字。未修改Unity素材引用或PDF。
+
+最终提示词：
+Use case: stylized-concept.
+Create ONE new finished fantasy card-game enemy portrait: an adult anthropomorphic WHITE GOOSE THIEF, in a vertical 2:3 image. This is the same visual family as a bold medieval duck card game: very strong clean BLACK ink contour lines, angular expressive silhouettes, large crisp flat colors, limited hard-edged shadow shapes, subtle printed-paper grain, quirky serious storybook / tarot illustration, no realistic rendering.
+
+Character and pose: a recognizably adult white goose with a long graceful goose neck, long orange beak, white feathered face and narrow sly eyes. A dark slate-blue hood frames the head without concealing the eyes or beak. Muted deep teal cloak and simple dark leather belts and buckles. Three-quarter waist-to-upper-thigh portrait. One articulated feathered wing-hand firmly grips the tied neck of a small brown stolen coin pouch with a few gold coins visible; the other wing-hand holds a modest short silver dagger pointed down. Clearly a crafty thief, confident and mischievous, not a soldier or a tax official. Believable readable two-wing anatomy, two hands only. No ledger, no stamp, no tricorne hat.
+
+Composition: single centered character fills the portrait attractively; head and hood have margin above, eyes near the upper third, and face and upper shoulders must remain recognizable when the top portion of this vertical portrait is cropped to a square avatar. Keep full beak, hood, hands, dagger and coin pouch inside the canvas. Do not crop the top of the hood. Strong silhouette, white face clearly contrasted against hood.
+Background: simple opaque muted dark plum-gray flat paper-textured background, no scenery. Palette: ivory white feathers, warm orange beak, black outlines, slate hood, teal cloak, brown leather, small antique-gold accents.
+No border, no ornamental frame, no card UI, no text, no letters, no numbers, no watermark, no extra characters, no chibi, no pixels, no 3D, no photorealism, no soft airbrushed lighting, no blood or gore. This is only the center character artwork for later use in an existing game frame.

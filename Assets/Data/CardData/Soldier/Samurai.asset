@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Samurai
   m_EditorClassIdentifier: Assembly-CSharp::CardDataSO
   cardName: Samurai
-  cardImage: {fileID: 21300000, guid: 90a39e7c506a16648aff31da844ff24b, type: 3}
+  cardImage: {fileID: -6530459846407747442, guid: aedf8cb25afbafa439d9f740051ef0e7, type: 3}
   cardType: 0
   isMultiply: 0
   Attack: 2

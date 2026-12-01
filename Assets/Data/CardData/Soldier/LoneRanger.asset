@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: LoneRanger
   m_EditorClassIdentifier: Assembly-CSharp::CardDataSO
   cardName: Lone Ranger
-  cardImage: {fileID: 21300000, guid: dc96d5dea11a16d44a4aca04318e8dab, type: 3}
+  cardImage: {fileID: -6978866843809221721, guid: 02a0d6fa738823d4ebfd68d2ec171433, type: 3}
   cardType: 0
   isMultiply: 0
   Attack: 6

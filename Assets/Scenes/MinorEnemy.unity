@@ -931,12 +931,12 @@ GameObject:
   - component: {fileID: 893226738}
   - component: {fileID: 893226737}
   m_Layer: 0
-  m_Name: Field_02
+  m_Name: BattleBackground
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!212 &893226737
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -983,8 +983,8 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 907870031
   m_SortingLayer: 1
-  m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: abf6df836e0bd4fa2a1f2e7b0a29eadb, type: 3}
+  m_SortingOrder: -200
+  m_Sprite: {fileID: 21300000, guid: 870b68d8ec10fe34bbce95b9f9837b98, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1004,8 +1004,8 @@ Transform:
   m_GameObject: {fileID: 893226736}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.0763, y: -0.0668, z: 0}
-  m_LocalScale: {x: 1.1058612, y: 1.088141, z: 1.15}
+  m_LocalPosition: {x: -0.25, y: 0, z: 0}
+  m_LocalScale: {x: 1.3319378, y: 1.3319378, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -1328,7 +1328,7 @@ TilemapRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1244649025}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1

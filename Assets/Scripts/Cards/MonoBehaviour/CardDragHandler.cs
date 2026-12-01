@@ -19,6 +19,9 @@ public class CardDragHandler : MonoBehaviour, IBeginDragHandler, IDragHandler, I
             case CardType.Soldier:
             case CardType.Skill:
                 if(currentCard.isPlaced) return;
+                currentCard.currentSequence?.Kill();
+                currentCard.transform.DOKill();
+                currentCard.transform.localScale = Vector3.one * currentCard.handScale;
                 canMove = true;
                 PlayerHandManager.instance.isDraggingCard = true;
                 break;

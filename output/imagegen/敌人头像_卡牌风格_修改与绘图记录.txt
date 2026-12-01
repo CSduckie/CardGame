@@ -1,0 +1,74 @@
+本次使用内置 image_gen 重绘公鸡 Boss 与大鹅盗贼，直接使用原卡牌图片作为风格参考。
+用户后续要求背景更暗且不同于所有现有卡牌；核对10张原卡后统一改成深炭灰（目标#292B2F）。
+最终素材：Assets/Art/AI Asset/公鸡Boss.png、Assets/Art/AI Asset/大鹅盗贼.png。
+独立导出：output/portraits/公鸡Boss_卡牌风格_深灰背景_v3.png、output/portraits/大鹅盗贼_卡牌风格_深灰背景_v3.png。
+两张图片均为1254×1254；保留.meta GUID、敌人数据引用和UI头像框。本次不修改脚本和玩法数据。
+旧游戏图片及meta备份：.utmp/enemy-card-style-v2/backup。
+以下为实际绘图提示词与参考说明：
+工具：内置 image_gen，style-transfer 编辑模式。
+输出：output/portraits/公鸡Boss_卡牌风格_v2.png
+编辑目标：output/portraits/公鸡Boss_正方形.png
+直接图像参考：Assets/Art/卡面_改/骑士.png；Assets/Art/卡面_改/狂战士.png。
+生成源：C:/Users/cs200/.codex/generated_images/01a1be65-9cf2-7b12-afa9-7f583cc5b1e1/exec-56f482c1-6b3e-40d3-b379-31e10491345b.png
+
+Use case: style-transfer.
+Asset type: Square 1024x1024 rooster boss portrait for an existing illustrated card game.
+Inputs: Image 1 is the existing rooster boss portrait EDIT TARGET, only a subject/role reference. Images 2 and 3 are the user's ORIGINAL Knight and Berserker card art and are the authoritative STYLE REFERENCES. Completely redraw image 1 in the exact illustration language INSIDE those original cards.
+Primary request: Redraw this rooster warlord so he belongs beside the Knight and Berserker cards, as if drawn by their same illustrator. Keep the recognizable rooster identity: proud angry rooster, red comb and wattles, pale white feather neck, angular golden yellow beak, armored shoulders, red cloak, a halberd. The old target's treatment is WRONG and must be replaced, not mildly filtered.
+Style: The reference cards have surprisingly simple, bold flat shapes, irregular narrow hand-inked outlines, very flat ivory armor with only a handful of thin black etched strokes, solid black angular negative-space shadows, slightly awkward playful medieval bird anatomy, and brilliant blue/violet, scarlet, ivory and yellow. Match their naive angular drawing and graphic simplification directly. Rooster head should be a sharp side/three-quarter profile with elongated pointed beak and small menacing yellow eye, big simple scalloped red comb. Render armor in broad clean ivory segments with pointed shoulders like the Berserker; sparing red straps and yellow fasteners. Red cloak as one or two flat graphic shapes. Halberd simplified to ivory blade, vivid red wedge, green shaft, narrow black line.
+Composition: single waist-up character on a completely flat brilliant periwinkle-blue background matching the Knight card. Head and comb entirely visible with breathing room at top, face near upper center, shoulders well inside the sides. One halberd close beside him, framed naturally. Square output, character fills roughly 85 percent of height. No ornate frame, no card border, no disk, no number, no UI, no text.
+Critical replacement: eliminate the old portrait's thick logo-like black contour, elaborate gold ornament, heavy grunge and paper texture, brown shading, modeled volume, realistic feather layering and shaded cape folds. Use mainly flat unshaded bright color fields, crisp black ink, at most very faint sparse natural print marks exactly as reference interiors. No glossy rendering, no 3D, no painting gradients, no mascot logo look. This must look like a new illustration from the SAME ORIGINAL CARD DECK, not a generic fantasy portrait.
+工具：内置 image_gen，style-transfer EDIT。
+输出：output/portraits/大鹅盗贼_卡牌风格_v2.png
+编辑目标：E:/Portfolio-Card-Clone/output/portraits/大鹅盗贼_正方形.png
+参考1（主风格）：E:/Portfolio-Card-Clone/Assets/Art/卡面_改/独行侠.png
+参考2：E:/Portfolio-Card-Clone/Assets/Art/卡面_改/骑士.png
+参考3：E:/Portfolio-Card-Clone/Assets/Art/卡面_改/狂战士.png
+上述4个实际路径均通过 referenced_image_paths 传入工具。
+原生生成文件：C:/Users/cs200/.codex/generated_images/01a1c957-cbaf-7b82-86d7-45ab7a0f20f2/exec-9562f7fa-3adc-45fc-a3f5-a4d16e4d5dd7.png
+视觉检查：方形、完整尖角兜帽与长尖喙、红围巾、石板蓝披风、细黑线与大块黑色负形；去掉了旧版厚描边与颗粒纸纹。保留鹅、钱袋、匕首识别；无卡框、文字、数字。未覆盖旧图，未修改Unity和PDF。
+
+实际提示词：
+Use case: style-transfer EDIT.
+Image 1 is the edit target, the existing square white-goose thief portrait. Images 2, 3 and 4 are the user's ORIGINAL game cards and are the authoritative visual style references. COMPLETELY REPAINT image 1 to look like a new original card illustration drawn by the same hand as images 2–4. Do not merely recolor or filter the old portrait.
+
+STYLE MATCH PRIORITY:
+Use the INTERIOR FIGURE of Image 2 (hooded Lone Ranger) as the main reference: long pointed slate-blue hood, enormous angular black negative-space shapes, sweeping sharp cloak geometry, economical thin slightly irregular hand-drawn black outlines, broad uniform flat color fields. Use images 3 and 4 for the fanciful avian anatomy and saturated red / blue / ivory color language. Interior lines should be thin, roughly 1–3 pixels at 1024px, never the thick black 10px cartoon outline of image 1. The silhouette is angular and exaggerated, not softly rounded or anatomically realistic. Hard-edged black areas replace shaded modeling. NO grain, paper noise, canvas texture, stippling, gradients, glossy highlights, woodcut texture, crosshatched shadows, or bulky padded clothing.
+
+SUBJECT:
+One adult anthropomorphic WHITE GOOSE THIEF. Preserve the concept only: long white goose neck, very long sharp orange wedge-shaped beak, sly single visible eye, slate-blue angular hood and cloak, black inner hood, bright brick-red scarf sweeping behind the shoulder. One simplified feathered wing-hand grasps a tied small ochre coin pouch with 2–3 flat gold coins visible; the other holds a short simple ivory-bladed dagger downward, visible in the lower part of the portrait. Use only a few decisive feather marks, not detailed furry feather outlines. Strong diagonal beak and cloak contours echo the elongated proportions in the original cards. Keep the face visible inside the hood; unmistakably a goose, not a human assassin.
+
+COMPOSITION:
+Square 1:1 canvas, ideally 1024 x 1024. Single upper-body portrait with the complete head, hood tip, full beak and shoulders inside the image. Upper chest and hands with identifying props visible. Leave a small clear margin above the hood, avoid cropping the head. Plain uniform muted burgundy-red background like the dominant flat field of Image 2, no environment.
+Do NOT copy any outer decorative borders from images 2–4. No card frame, medallion, circle badge, labels, numbers, words, logo or watermark. No extra figures.
+The goal is an unmistakable style match to the ORIGINAL cards, not to the old thick-outline portrait.
+工具：内置 image_gen；仅修改背景色。
+输入：output/portraits/公鸡Boss_卡牌风格_v2.png
+输出：output/portraits/公鸡Boss_卡牌风格_深灰背景_v3.png
+已核对现有10张原卡牌背景，选用没有用于原卡底色的深炭灰。
+
+Use case: precise-object-edit / background recolor.
+Edit target: the supplied square rooster Boss portrait.
+Change ONLY the flat blue BACKGROUND to a considerably darker, neutral deep charcoal gray, near hex #292B2F. Flat opaque charcoal fills every background opening including around the halberd, between the halberd and character, and behind the comb and shoulders. No blue left in the backdrop. Do not add gradient, vignette, lighting, scenery, patterns or new paper/grunge texture.
+Keep the entire rooster character absolutely unchanged: pose, size, exact square composition and crop, red comb/wattles/cape, yellow beak and fasteners, ivory white armor and feathers, green weapon shaft, black linework, thin hatching, all drawing geometry, hand and weapon. Do NOT recolor any part of the character or armor. Do not darken the character. Keep the same flat graphic card-art rendering. No frame, text, badge, watermark. Maintain the square original dimensions. This is strictly one background color change, not a redraw.
+工具：内置 image_gen，precise-object-edit，单一目标局部背景颜色编辑。
+编辑目标：E:/Portfolio-Card-Clone/output/portraits/大鹅盗贼_卡牌风格_v2.png
+实际通过 referenced_image_paths 传入上述目标。
+输出：output/portraits/大鹅盗贼_卡牌风格_深灰背景_v3.png
+原生文件：C:/Users/cs200/.codex/generated_images/01a1c957-cbaf-7b82-86d7-45ab7a0f20f2/exec-bb997a48-0865-4566-b5b4-e76ba5a8b477.png
+变更：背景由暗红改为深炭灰（目标#292B2F）；保留鹅、尖兜帽、红围巾、手、钱袋、匕首、平涂配色和细线条。未覆盖旧图，未改Unity或PDF。
+
+实际提示词：
+Use case: precise-object-edit.
+Edit the supplied square goose-thief artwork. Change ONLY the background color.
+
+Replace every exposed burgundy-red BACKGROUND area behind the character with one perfectly uniform opaque dark charcoal gray, exact target hex #292B2F (RGB 41, 43, 47). All exterior background regions, including the corners and narrow gaps around the hood, beak, red scarf, wings and coin bag, must share this same charcoal. No gradients, texture, vignetting, glow or new scenery in the background.
+
+Everything belonging to the character is an invariant and must remain visually unchanged: exact original face and sly eyes, orange elongated beak, ivory white long neck and both hands, pointed slate-blue hood, slate-blue cloak, the red scarf and its red color, gold clasp, brown coin bag with coins, dagger and handle, belt buckle, black negative-space shadows, very thin hand-drawn black lines, all silhouettes and precise pose. Do NOT mistake the red SCARF for background. Do not redraw, restyle, move, scale, crop or change the character. Keep the square 1:1 canvas and original framing, all object positions and edges. No frame, text, logos, numbers or UI. This is a background-only color replacement.
+
+验证结果：Unity同步导入成功；两个头像均为1254×1254，原GUID保持不变。
+实机进入Boss和EliteEnemy战斗核验：角色图完整位于原木质头像框内，正方形比例1:1，RectMask2D启用。
+新版封面：output/cover/游戏封面_卡牌风格新版_4K.png，3840×2160真实游戏截图。
+截图回合：Boss第4回合。正常新游戏进入可用Boss房间；第1回合放置Minister，第2回合等待起始格警告解除，第3回合放Knight与Farmer，第4回合放Lone Ranger。
+牌面、伤害、回合、地图均来自游戏自身逻辑，无数值改写；封面没有AI生成或合成。
+本轮运行Unity控制台error条目0。截图后退出Play Mode并还原15个数据对象快照；脚本/数据/场景/Prefab磁盘SHA256对比无变动。

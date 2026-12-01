@@ -1,0 +1,1184 @@
+[
+  {
+    "width": 234.5,
+    "context": "",
+    "text": "鸭子军团 / 卡牌机制",
+    "boxWidth": 1200.0
+  },
+  {
+    "width": 87.5,
+    "context": "",
+    "text": "01 / 12",
+    "boxWidth": 240.0
+  },
+  {
+    "width": 177.6,
+    "context": "",
+    "text": "角色卡 · 加法型",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 152.0,
+    "context": "农民",
+    "text": "农民",
+    "boxWidth": 910.0
+  },
+  {
+    "width": 103.9,
+    "context": "",
+    "text": "Farmer",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 125.0,
+    "context": "",
+    "text": "基础加法值",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 53.0,
+    "context": "",
+    "text": "1",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "农民",
+    "text": "同伴集结增益",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 612.0,
+    "context": "农民",
+    "text": "每次部署农民时，重新计算集结加成。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 396.0,
+    "context": "农民",
+    "text": "场上每有一名其他农民，",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 510.4,
+    "context": "农民",
+    "text": "每张农民便获得 1 点额外数值。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 92.0,
+    "context": "",
+    "text": "卡牌图鉴",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 176.3,
+    "context": "",
+    "text": "部署 · 推进 · 组合",
+    "boxWidth": 660.0
+  },
+  {
+    "width": 234.5,
+    "context": "",
+    "text": "鸭子军团 / 卡牌机制",
+    "boxWidth": 1200.0
+  },
+  {
+    "width": 87.5,
+    "context": "",
+    "text": "02 / 12",
+    "boxWidth": 240.0
+  },
+  {
+    "width": 177.6,
+    "context": "",
+    "text": "角色卡 · 加法型",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 152.0,
+    "context": "骑士",
+    "text": "骑士",
+    "boxWidth": 910.0
+  },
+  {
+    "width": 97.5,
+    "context": "",
+    "text": "Knight",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 125.0,
+    "context": "",
+    "text": "基础加法值",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 53.0,
+    "context": "",
+    "text": "3",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "骑士",
+    "text": "基础伤害支柱",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 402.4,
+    "context": "骑士",
+    "text": "提供 3 点基础加算数值。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 360.0,
+    "context": "骑士",
+    "text": "配合列修正与倍率卡，",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 432.0,
+    "context": "骑士",
+    "text": "构成军团的基础伤害来源。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 92.0,
+    "context": "",
+    "text": "卡牌图鉴",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 176.3,
+    "context": "",
+    "text": "部署 · 推进 · 组合",
+    "boxWidth": 660.0
+  },
+  {
+    "width": 234.5,
+    "context": "",
+    "text": "鸭子军团 / 卡牌机制",
+    "boxWidth": 1200.0
+  },
+  {
+    "width": 87.5,
+    "context": "",
+    "text": "03 / 12",
+    "boxWidth": 240.0
+  },
+  {
+    "width": 177.6,
+    "context": "",
+    "text": "角色卡 · 加法型",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "弓箭手",
+    "text": "弓箭手",
+    "boxWidth": 910.0
+  },
+  {
+    "width": 97.7,
+    "context": "",
+    "text": "Archer",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 125.0,
+    "context": "",
+    "text": "基础加法值",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 53.0,
+    "context": "",
+    "text": "2",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "弓箭手",
+    "text": "协同转为倍率",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 540.0,
+    "context": "弓箭手",
+    "text": "部署时，若右侧紧邻格已有卡牌，",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 576.0,
+    "context": "弓箭手",
+    "text": "自身转为倍率型；否则保持加法型。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 396.0,
+    "context": "弓箭手",
+    "text": "该条件仅在部署时判断。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 92.0,
+    "context": "",
+    "text": "卡牌图鉴",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 176.3,
+    "context": "",
+    "text": "部署 · 推进 · 组合",
+    "boxWidth": 660.0
+  },
+  {
+    "width": 234.5,
+    "context": "",
+    "text": "鸭子军团 / 卡牌机制",
+    "boxWidth": 1200.0
+  },
+  {
+    "width": 87.5,
+    "context": "",
+    "text": "04 / 12",
+    "boxWidth": 240.0
+  },
+  {
+    "width": 177.6,
+    "context": "",
+    "text": "角色卡 · 加法型",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 152.0,
+    "context": "武士",
+    "text": "武士",
+    "boxWidth": 910.0
+  },
+  {
+    "width": 120.4,
+    "context": "",
+    "text": "Samurai",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 125.0,
+    "context": "",
+    "text": "基础加法值",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 53.0,
+    "context": "",
+    "text": "2",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "武士",
+    "text": "逐格推进成长",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 582.4,
+    "context": "武士",
+    "text": "每次成功向右推进，积累 1 点成长。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 504.0,
+    "context": "武士",
+    "text": "成长会在后续推进中计入数值。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 540.0,
+    "context": "武士",
+    "text": "被冻结而未移动时，不触发成长。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 92.0,
+    "context": "",
+    "text": "卡牌图鉴",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 176.3,
+    "context": "",
+    "text": "部署 · 推进 · 组合",
+    "boxWidth": 660.0
+  },
+  {
+    "width": 234.5,
+    "context": "",
+    "text": "鸭子军团 / 卡牌机制",
+    "boxWidth": 1200.0
+  },
+  {
+    "width": 87.5,
+    "context": "",
+    "text": "05 / 12",
+    "boxWidth": 240.0
+  },
+  {
+    "width": 177.6,
+    "context": "",
+    "text": "角色卡 · 加法型",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "狂战士",
+    "text": "狂战士",
+    "boxWidth": 910.0
+  },
+  {
+    "width": 139.0,
+    "context": "",
+    "text": "Berserker",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 125.0,
+    "context": "",
+    "text": "基础加法值",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 106.1,
+    "context": "",
+    "text": "12",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "狂战士",
+    "text": "稳定高额输出",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 423.5,
+    "context": "狂战士",
+    "text": "拥有 12 点基础加算数值。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 540.0,
+    "context": "狂战士",
+    "text": "不受列数值修正与特殊地格影响。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 396.0,
+    "context": "狂战士",
+    "text": "仍会受到敌人能力干扰。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 92.0,
+    "context": "",
+    "text": "卡牌图鉴",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 176.3,
+    "context": "",
+    "text": "部署 · 推进 · 组合",
+    "boxWidth": 660.0
+  },
+  {
+    "width": 234.5,
+    "context": "",
+    "text": "鸭子军团 / 卡牌机制",
+    "boxWidth": 1200.0
+  },
+  {
+    "width": 87.5,
+    "context": "",
+    "text": "06 / 12",
+    "boxWidth": 240.0
+  },
+  {
+    "width": 177.6,
+    "context": "",
+    "text": "角色卡 · 加法型",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "爆破手",
+    "text": "爆破手",
+    "boxWidth": 910.0
+  },
+  {
+    "width": 117.4,
+    "context": "",
+    "text": "Bomber",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 125.0,
+    "context": "",
+    "text": "基础加法值",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 53.0,
+    "context": "",
+    "text": "0",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "爆破手",
+    "text": "终点概率爆发",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 288.0,
+    "context": "爆破手",
+    "text": "抵达最后一列时，",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 544.4,
+    "context": "爆破手",
+    "text": "60% 概率增加 5～9 点当前数值，",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 336.9,
+    "context": "爆破手",
+    "text": "40% 概率直接离场。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 540.0,
+    "context": "爆破手",
+    "text": "自身不受列修正与特殊地格影响。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 92.0,
+    "context": "",
+    "text": "卡牌图鉴",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 176.3,
+    "context": "",
+    "text": "部署 · 推进 · 组合",
+    "boxWidth": 660.0
+  },
+  {
+    "width": 234.5,
+    "context": "",
+    "text": "鸭子军团 / 卡牌机制",
+    "boxWidth": 1200.0
+  },
+  {
+    "width": 87.5,
+    "context": "",
+    "text": "07 / 12",
+    "boxWidth": 240.0
+  },
+  {
+    "width": 177.6,
+    "context": "",
+    "text": "角色卡 · 倍率型",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 152.0,
+    "context": "大臣",
+    "text": "大臣",
+    "boxWidth": 910.0
+  },
+  {
+    "width": 121.2,
+    "context": "",
+    "text": "Minister",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 150.0,
+    "context": "",
+    "text": "基础倍率贡献",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 53.0,
+    "context": "",
+    "text": "1",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "大臣",
+    "text": "同伴阵亡成长",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 504.0,
+    "context": "大臣",
+    "text": "其他场上卡牌触发阵亡效果时，",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 330.4,
+    "context": "大臣",
+    "text": "自身积累 1 点成长。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 540.0,
+    "context": "大臣",
+    "text": "成长在后续推进中提高倍率贡献。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 92.0,
+    "context": "",
+    "text": "卡牌图鉴",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 176.3,
+    "context": "",
+    "text": "部署 · 推进 · 组合",
+    "boxWidth": 660.0
+  },
+  {
+    "width": 234.5,
+    "context": "",
+    "text": "鸭子军团 / 卡牌机制",
+    "boxWidth": 1200.0
+  },
+  {
+    "width": 87.5,
+    "context": "",
+    "text": "08 / 12",
+    "boxWidth": 240.0
+  },
+  {
+    "width": 177.6,
+    "context": "",
+    "text": "角色卡 · 加法型",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 152.0,
+    "context": "工兵",
+    "text": "工兵",
+    "boxWidth": 910.0
+  },
+  {
+    "width": 104.0,
+    "context": "",
+    "text": "Sapper",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 125.0,
+    "context": "",
+    "text": "基础加法值",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 53.0,
+    "context": "",
+    "text": "2",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "工兵",
+    "text": "清理地形转型",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 396.0,
+    "context": "工兵",
+    "text": "自身免疫特殊地格效果。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 720.0,
+    "context": "工兵",
+    "text": "推进至特殊地格时，将其清除并转为倍率型；",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 468.0,
+    "context": "工兵",
+    "text": "进入普通格后，恢复加法型。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 92.0,
+    "context": "",
+    "text": "卡牌图鉴",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 176.3,
+    "context": "",
+    "text": "部署 · 推进 · 组合",
+    "boxWidth": 660.0
+  },
+  {
+    "width": 234.5,
+    "context": "",
+    "text": "鸭子军团 / 卡牌机制",
+    "boxWidth": 1200.0
+  },
+  {
+    "width": 87.5,
+    "context": "",
+    "text": "09 / 12",
+    "boxWidth": 240.0
+  },
+  {
+    "width": 177.6,
+    "context": "",
+    "text": "角色卡 · 倍率型",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "指挥官",
+    "text": "指挥官",
+    "boxWidth": 910.0
+  },
+  {
+    "width": 184.0,
+    "context": "",
+    "text": "Commander",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 150.0,
+    "context": "",
+    "text": "基础倍率贡献",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 53.0,
+    "context": "",
+    "text": "1",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "指挥官",
+    "text": "基础倍率支援",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 474.4,
+    "context": "指挥官",
+    "text": "为总倍率提供 1 点基础贡献。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 540.0,
+    "context": "指挥官",
+    "text": "配合加法型卡牌，放大军团伤害。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 576.0,
+    "context": "指挥官",
+    "text": "推进时可利用列修正提高倍率贡献。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 92.0,
+    "context": "",
+    "text": "卡牌图鉴",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 176.3,
+    "context": "",
+    "text": "部署 · 推进 · 组合",
+    "boxWidth": 660.0
+  },
+  {
+    "width": 234.5,
+    "context": "",
+    "text": "鸭子军团 / 卡牌机制",
+    "boxWidth": 1200.0
+  },
+  {
+    "width": 87.5,
+    "context": "",
+    "text": "10 / 12",
+    "boxWidth": 240.0
+  },
+  {
+    "width": 177.6,
+    "context": "",
+    "text": "角色卡 · 加法型",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "独行侠",
+    "text": "独行侠",
+    "boxWidth": 910.0
+  },
+  {
+    "width": 187.2,
+    "context": "",
+    "text": "Lone Ranger",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 125.0,
+    "context": "",
+    "text": "基础加法值",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 53.0,
+    "context": "",
+    "text": "6",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "独行侠",
+    "text": "独列强化输出",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 635.3,
+    "context": "独行侠",
+    "text": "独占所在列时，基础数值由 6 变为 12。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 535.8,
+    "context": "独行侠",
+    "text": "同列出现其他卡牌后，恢复为 6。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 540.0,
+    "context": "独行侠",
+    "text": "仍会受到列修正与地格效果影响。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 92.0,
+    "context": "",
+    "text": "卡牌图鉴",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 176.3,
+    "context": "",
+    "text": "部署 · 推进 · 组合",
+    "boxWidth": 660.0
+  },
+  {
+    "width": 234.5,
+    "context": "",
+    "text": "鸭子军团 / 卡牌机制",
+    "boxWidth": 1200.0
+  },
+  {
+    "width": 87.5,
+    "context": "",
+    "text": "11 / 12",
+    "boxWidth": 240.0
+  },
+  {
+    "width": 203.6,
+    "context": "",
+    "text": "技能卡 · 单次结算",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 304.0,
+    "context": "加算技能",
+    "text": "加算技能",
+    "boxWidth": 910.0
+  },
+  {
+    "width": 217.3,
+    "context": "",
+    "text": "Additive Boost",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 150.0,
+    "context": "",
+    "text": "临时加法增益",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 171.5,
+    "context": "",
+    "text": "+10",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "加算技能",
+    "text": "补充基础伤害",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 484.9,
+    "context": "加算技能",
+    "text": "使用后，临时加法值增加 10，",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 576.0,
+    "context": "加算技能",
+    "text": "参与下一次伤害结算，结算后清零。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 324.0,
+    "context": "加算技能",
+    "text": "技能卡使用后消耗。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 92.0,
+    "context": "",
+    "text": "卡牌图鉴",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 176.3,
+    "context": "",
+    "text": "部署 · 推进 · 组合",
+    "boxWidth": 660.0
+  },
+  {
+    "width": 234.5,
+    "context": "",
+    "text": "鸭子军团 / 卡牌机制",
+    "boxWidth": 1200.0
+  },
+  {
+    "width": 87.5,
+    "context": "",
+    "text": "12 / 12",
+    "boxWidth": 240.0
+  },
+  {
+    "width": 203.6,
+    "context": "",
+    "text": "技能卡 · 单次结算",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 304.0,
+    "context": "倍率技能",
+    "text": "倍率技能",
+    "boxWidth": 910.0
+  },
+  {
+    "width": 237.1,
+    "context": "",
+    "text": "Multiplier Boost",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 150.0,
+    "context": "",
+    "text": "临时倍率增益",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 118.5,
+    "context": "",
+    "text": "+2",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 228.0,
+    "context": "倍率技能",
+    "text": "放大组合输出",
+    "boxWidth": 900.0
+  },
+  {
+    "width": 463.8,
+    "context": "倍率技能",
+    "text": "使用后，临时总倍率增加 2，",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 576.0,
+    "context": "倍率技能",
+    "text": "参与下一次伤害结算，结算后清零。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 598.5,
+    "context": "倍率技能",
+    "text": "效果是倍率 +2，而非最终伤害翻倍。",
+    "boxWidth": 890.0
+  },
+  {
+    "width": 92.0,
+    "context": "",
+    "text": "卡牌图鉴",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 176.3,
+    "context": "",
+    "text": "部署 · 推进 · 组合",
+    "boxWidth": 660.0
+  },
+  {
+    "width": 216.5,
+    "context": "",
+    "text": "鸭子军团 / 特殊地格",
+    "boxWidth": 850.0
+  },
+  {
+    "width": 28.1,
+    "context": "",
+    "text": "01",
+    "boxWidth": 100.0
+  },
+  {
+    "width": 240.0,
+    "context": "冻结地格",
+    "text": "冻结地格",
+    "boxWidth": 1000.0
+  },
+  {
+    "width": 204.0,
+    "context": "冻结地格",
+    "text": "跳过一次推进",
+    "boxWidth": 1000.0
+  },
+  {
+    "width": 480.0,
+    "context": "冻结地格",
+    "text": "使卡牌冻结，跳过下一次向右推进。",
+    "boxWidth": 1020.0
+  },
+  {
+    "width": 600.0,
+    "context": "冻结地格",
+    "text": "随后解除冻结，改变卡牌停留与组合的节奏。",
+    "boxWidth": 1020.0
+  },
+  {
+    "width": 76.0,
+    "context": "",
+    "text": "FREEZE",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 88.0,
+    "context": "",
+    "text": "特殊地格",
+    "boxWidth": 325.0
+  },
+  {
+    "width": 216.5,
+    "context": "",
+    "text": "鸭子军团 / 特殊地格",
+    "boxWidth": 850.0
+  },
+  {
+    "width": 28.1,
+    "context": "",
+    "text": "02",
+    "boxWidth": 100.0
+  },
+  {
+    "width": 240.0,
+    "context": "高塔地格",
+    "text": "高塔地格",
+    "boxWidth": 1000.0
+  },
+  {
+    "width": 193.0,
+    "context": "高塔地格",
+    "text": "当前数值 +2",
+    "boxWidth": 1000.0
+  },
+  {
+    "width": 416.5,
+    "context": "高塔地格",
+    "text": "触发时，卡牌当前数值增加 2。",
+    "boxWidth": 1020.0
+  },
+  {
+    "width": 510.0,
+    "context": "高塔地格",
+    "text": "加法卡与倍率卡都可以获得数值提升。",
+    "boxWidth": 1020.0
+  },
+  {
+    "width": 79.4,
+    "context": "",
+    "text": "TOWER",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 88.0,
+    "context": "",
+    "text": "特殊地格",
+    "boxWidth": 325.0
+  },
+  {
+    "width": 216.5,
+    "context": "",
+    "text": "鸭子军团 / 特殊地格",
+    "boxWidth": 850.0
+  },
+  {
+    "width": 28.1,
+    "context": "",
+    "text": "03",
+    "boxWidth": 100.0
+  },
+  {
+    "width": 240.0,
+    "context": "中毒地格",
+    "text": "中毒地格",
+    "boxWidth": 1000.0
+  },
+  {
+    "width": 204.0,
+    "context": "中毒地格",
+    "text": "当前数值减半",
+    "boxWidth": 1000.0
+  },
+  {
+    "width": 540.0,
+    "context": "中毒地格",
+    "text": "触发时，卡牌当前数值减半，舍去小数。",
+    "boxWidth": 1020.0
+  },
+  {
+    "width": 510.0,
+    "context": "中毒地格",
+    "text": "需要权衡推进路径带来的收益与损失。",
+    "boxWidth": 1020.0
+  },
+  {
+    "width": 86.4,
+    "context": "",
+    "text": "POISON",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 88.0,
+    "context": "",
+    "text": "特殊地格",
+    "boxWidth": 325.0
+  },
+  {
+    "width": 216.5,
+    "context": "",
+    "text": "鸭子军团 / 特殊地格",
+    "boxWidth": 850.0
+  },
+  {
+    "width": 28.1,
+    "context": "",
+    "text": "04",
+    "boxWidth": 100.0
+  },
+  {
+    "width": 240.0,
+    "context": "陷阱地格",
+    "text": "陷阱地格",
+    "boxWidth": 1000.0
+  },
+  {
+    "width": 306.0,
+    "context": "陷阱地格",
+    "text": "销毁卡牌，消耗陷阱",
+    "boxWidth": 1000.0
+  },
+  {
+    "width": 420.0,
+    "context": "陷阱地格",
+    "text": "触发后销毁卡牌，并清除陷阱。",
+    "boxWidth": 1020.0
+  },
+  {
+    "width": 360.0,
+    "context": "陷阱地格",
+    "text": "该格随后恢复为普通地格。",
+    "boxWidth": 1020.0
+  },
+  {
+    "width": 55.9,
+    "context": "",
+    "text": "TRAP",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 88.0,
+    "context": "",
+    "text": "特殊地格",
+    "boxWidth": 325.0
+  },
+  {
+    "width": 264.5,
+    "context": "",
+    "text": "鸭子军团 / 首领预警状态",
+    "boxWidth": 850.0
+  },
+  {
+    "width": 28.1,
+    "context": "",
+    "text": "05",
+    "boxWidth": 100.0
+  },
+  {
+    "width": 240.0,
+    "context": "袭击预警",
+    "text": "袭击预警",
+    "boxWidth": 1000.0
+  },
+  {
+    "width": 272.0,
+    "context": "袭击预警",
+    "text": "第一列即将被清空",
+    "boxWidth": 1000.0
+  },
+  {
+    "width": 450.0,
+    "context": "袭击预警",
+    "text": "首领每两个玩家回合标记第一列。",
+    "boxWidth": 1020.0
+  },
+  {
+    "width": 600.0,
+    "context": "袭击预警",
+    "text": "结束该回合时，在伤害结算前清除该列卡牌。",
+    "boxWidth": 1020.0
+  },
+  {
+    "width": 174.5,
+    "context": "",
+    "text": "BOSS WARNING",
+    "boxWidth": 700.0
+  },
+  {
+    "width": 132.0,
+    "context": "",
+    "text": "首领预警状态",
+    "boxWidth": 325.0
+  }
+]

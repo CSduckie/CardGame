@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Sapper
   m_EditorClassIdentifier: Assembly-CSharp::CardDataSO
   cardName: Sapper
-  cardImage: {fileID: 21300000, guid: ce315fcab986b6848ab66f3e50ec8d0d, type: 3}
+  cardImage: {fileID: 3126353167034777935, guid: 55f2347a7a4941648803ab3dbd262000, type: 3}
   cardType: 0
   isMultiply: 0
   Attack: 2

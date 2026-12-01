@@ -1,0 +1,19 @@
+本次恢复依据：2026-09-04 历史版本 a04353b 的卡牌尺寸与手牌排列。
+
+修改文件与数值：
+1. Assets/Scripts/Cards/MonoBehaviour/Card.cs：handScale 1.35 -> 1；slotScale 0.9 -> 1.1。
+2. Assets/Prefab/Card.prefab：同步上述两个序列化缩放值。
+3. Assets/Scripts/Managers/CardLayoutManager.cs：maxWidth 9 -> 7；cardSpacing 2.65 -> 2；水平手牌中心y -4 -> -4.5。
+4. Assets/Scenes/CameraScene.unity：同步maxWidth=7、cardSpacing=2、centerPoint.y=-4.5。
+
+沿用现有Card/Slot/手牌布局结构和动画入口；以上为本轮全部持久化改动。
+Dealt Knight scale=(1.00, 1.00, 1.00) position=(-1.00, -4.50, 0.00)
+Dealt Minister scale=(1.00, 1.00, 1.00) position=(1.00, -4.50, 0.00)
+Dragging scale=(1.00, 1.00, 1.00)
+Layout spacing=2, width=7, center=(0.00, -4.50, 0.00)
+Placed Minister localScale=(1.10, 1.10, 1.10), worldScale=(0.88, 0.88, 1.10)
+Hand Samurai scale=(1.00, 1.00, 1.00)
+Hand Farmer scale=(1.00, 1.00, 1.00)
+Hand Knight scale=(1.00, 1.00, 1.00)
+Moved Minister to 1,2 scale=(1.10, 1.10, 1.10)
+运行检查：发牌及拖拽缩放1、落槽及回合移动后局部缩放1.1，控制台error为0。已还原测试进度并恢复原编辑场景。

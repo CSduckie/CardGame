@@ -1,0 +1,474 @@
+[
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect.meta",
+    "Hash": "06836C3CFC0A240F7CCD26F45F03C013E3DE6389A53183CD5099C9BFCEE8A4B9"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Library.meta",
+    "Hash": "3709DC303DE30B91BD21CF4F3C39E6F7212F8DDC99AB8A2CF8466FDD9E1E30D7"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData.meta",
+    "Hash": "CAC1B9BDB5FD4B4829FE478FC033A51A77C9517BDDEEE7B3DCF7E45FA34A5CB7"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Enemy Data.meta",
+    "Hash": "766A622F6351D19017876E0DB07321649549782CA299436CCC3DAEE9635D8753"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events.meta",
+    "Hash": "512D8552D1F9C308FE1DC4A56D1A27125FC4DEA0B6C473C855D2A67894E54A89"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Item Data.meta",
+    "Hash": "F305BAD435FBA53D742F81B2AC25202969B73F9709FEEB4DD65E55ABDFCD844E"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Item Library.meta",
+    "Hash": "62143F97C67AF450A0D759EB718BD39DFB08F1331E5DC76201CE8D7971FD6162"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Player.meta",
+    "Hash": "796239EAF768777CEF06FC495F35BE5AE06133943A7C87CA0CA893FDBFB8A1C5"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\RoomData.meta",
+    "Hash": "59C514CD745113927003941785D5F72A331A581AA8D27CE1878CB3310AF0BA76"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Settings.meta",
+    "Hash": "1577F44219DEB849DD60C76B10D5B0FD792D2F1652082946D284C7ACFB2B963A"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\AddaddValueEffect.asset",
+    "Hash": "B3B9A96B24B76909FB1D3FED45A1031091E08FB4445720B9C25616573D689724"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\AddaddValueEffect.asset.meta",
+    "Hash": "59E0CD56483FD9398710F3467348709D013C2C55B8A536DAC712B5D0D664C317"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\AddMultiplyValueEffect.asset",
+    "Hash": "72AAA343C13C5EECCDF31B86D6FF08F6FE1238607366C280980F6CB597A6E6F1"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\AddMultiplyValueEffect.asset.meta",
+    "Hash": "1B11A36B23B401AA0D7DFBEF780BADA7038D620E45519A5BCBA6C8797E3CFB15"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\ChangeIsMultiplyEffect.asset",
+    "Hash": "4F88E45116E13FB3657CB608C597BE91FFEEEF2CB37FA35EBCADB76145775219"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\ChangeIsMultiplyEffect.asset.meta",
+    "Hash": "E571936DACFE954FE744E5D04B90DA380F4A47F84371C362D09C77964E042383"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\CleanSpecialGridEffect.asset",
+    "Hash": "62BED1F848BBD33B23E92464D01EA84D61B618736C8BDBDF5146EF0BDCD3EFBE"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\CleanSpecialGridEffect.asset.meta",
+    "Hash": "6D7734B0CB55E6BD614F8D8707C004DA244AD039BD1B2B2081828BB9E00A4BBB"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\FarmerLegionEffect.asset",
+    "Hash": "265D423EEB1B026482ECC38D874791C35FCE16C2FBDB2E6D42BEE15D80EEAEF9"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\FarmerLegionEffect.asset.meta",
+    "Hash": "B76E9871550230267EFB5B07E50985C52BE251433D0D5582D8EBCEB029A873AC"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\IgnoreModifierEffect.asset",
+    "Hash": "ACFFD71330BE36E8D8C12FC8CB2C41CD7804F5B3E17DFF5E1D324065FED73F04"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\IgnoreModifierEffect.asset.meta",
+    "Hash": "ACC1DE1A31267EC31678066570B199796E5969F5EF148E17FAFBB29E7B9321C2"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\IgnoreSloteffectEffect.asset",
+    "Hash": "FF378884A2E7C2C637470E7FD1A477CDB7CB2D19E795D3B3623DE66093DB2AB0"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\IgnoreSloteffectEffect.asset.meta",
+    "Hash": "834E0E0FED214557FB60CF5EA4E20D5A0AF63566DCAE3BF5DE5FC0C4C1CE5023"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\LastColumnChangeValueEffect.asset",
+    "Hash": "B20191472BD11BAACCA1C0E73C2431DD11E73DF10863A1A8995E1F9D9BA10041"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\LastColumnChangeValueEffect.asset.meta",
+    "Hash": "08667C2C0F9951A8F9BBFE2A05E7FFE9724095535853C591A4B34380F98F6BB0"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\LoneRangerEffect.asset",
+    "Hash": "0ED5437E73F29DEE8388B789FD3C5031DD4F922E2D22C3668E6C8264E5482D9B"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\LoneRangerEffect.asset.meta",
+    "Hash": "4946AFA2822D8C6834D70F32481E02263314B8F6C993A5E9F6A8C924EAA72935"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\MoveAddValueEffect.asset",
+    "Hash": "2952112778C676CE095FD205A8B723701E811E459578010E1AB4F6266519CDBF"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\MoveAddValueEffect.asset.meta",
+    "Hash": "9EFC521F9EC5168C1F0E4340E640FFC9684F3EA1099A441BDABECAE79DF77DB3"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\OtherCardsDieAddValueEffect.asset",
+    "Hash": "DC0DCDC44846207BC419F6501AEE20B4EE09AE858D516CC22CF334D1496DF7FC"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Effect\\OtherCardsDieAddValueEffect.asset.meta",
+    "Hash": "D461B2E9F2133BEFCA0F455D93AD2B0D803E55A68A9459E8D0854FFA1723D4AA"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Library\\NewGame Library.asset",
+    "Hash": "83D55ED6D234511B3290732E25D2422C5B2C8A45CFD8365B6A817C0D835FBB76"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Library\\NewGame Library.asset.meta",
+    "Hash": "26373CE2621B982D6E9C0E4898641DF7D49CE34329014E0862980E3035BD3932"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Library\\Player Hold Library.asset",
+    "Hash": "7CB2C95281027260F0DDC83225DCB4B5C8B281974568A952E700875A8936D81A"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Card Library\\Player Hold Library.asset.meta",
+    "Hash": "434F451DBBE681F38FD4BCEAFCDC915C648785A248A6140EC95DA52C5721B34D"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\AddMultiplySkill.asset",
+    "Hash": "D266D6A9514664D03D2C1BADC9149781FD7AE47A62ADBD673D37A491ED56049C"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\AddMultiplySkill.asset.meta",
+    "Hash": "B7C11360319CE09CA5B34E51263951E32184330C731EF229232F0DCDFC07967A"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\AddValueSkill.asset",
+    "Hash": "5B6DAFA4C18FD757CB4471018D3EF103424F381C0CAE0E88E7F38C6DCDA7B368"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\AddValueSkill.asset.meta",
+    "Hash": "F40900D7E119D191329E7BD2DB11E4BBD1B171AEB3D7953EE6C85ECB04DA323E"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier.meta",
+    "Hash": "474817CB5631A691C1411F147EA02D60FBF07A576E5CB4D80CBBF9F016952DA5"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Archer.asset",
+    "Hash": "0EC2935B67CB27AC486F990B2465D8B1C8E303B02E95EC1901CFBE7DD6B07BDA"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Archer.asset.meta",
+    "Hash": "A1EB25C0F03A1C38ED3198A06C9CBC898F9DCFD037C16F27AC177CD797E35F17"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Berserker.asset",
+    "Hash": "6322D7240374B69D87D090C9FF842896EE29F84F610B294D6B6E08E7F4F087C0"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Berserker.asset.meta",
+    "Hash": "A652B3B833B2E05190FB63A17163487FEE7B77A6709A20B4097CDB931C49374D"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Bomber.asset",
+    "Hash": "FF883078EBC9C8DD1A2C8A123067276ADA29AD0DFBBF858993CFA7CF5781BCA6"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Bomber.asset.meta",
+    "Hash": "EDD541567F753C8D0996B2BBAD9D687F1FAE0F3B4825757082C3E0B4A2C83249"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Commander.asset",
+    "Hash": "13BC71802BDA92965E86F35619052370E8252F49EAC92E4F0F1B2E82D6A9ED7C"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Commander.asset.meta",
+    "Hash": "158AB5600B6389F30A5A68FE07B8D0F228D505D90259D6312AB672BD6F8B0B6E"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Farmer.asset",
+    "Hash": "1FDE0CF81E99E0A37C3AF92D502C17A09F800A5E5E327328994D9F4D1BA547C2"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Farmer.asset.meta",
+    "Hash": "36F2FD06FBF62E373193CDE5B9FBB3637435698F7794002EEF5843546B921671"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Knight.asset",
+    "Hash": "F2114BC78521FB55863A169A1DABBAEA3954C692EC6DB9DA85B431D7136105FA"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Knight.asset.meta",
+    "Hash": "13DB3B9AB6DC6339329AAEB21FDF0EA210A2833F067B35633722E17575301E83"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\LoneRanger.asset",
+    "Hash": "FC3A723C9AEA55181952983F5ED0752D0EEAF5694CE7A82F44ED08BABADD2405"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\LoneRanger.asset.meta",
+    "Hash": "5D4485FCEC42435B492B04B124125948F47549D220741A5EEA45546888AA99B6"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Minister.asset",
+    "Hash": "EEAC4231A6168F8E0DD66D16FF4E8D9518E580D887FCE09361D97C1B250A2170"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Minister.asset.meta",
+    "Hash": "E713A985D299AF0A46FB8C437CA5C6E669E27FC459943799E1949C4C951221FE"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Samurai.asset",
+    "Hash": "46306EB1369274DC087E0B8906A76D190041F1DD37D4FF31172B0D7C03278791"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Samurai.asset.meta",
+    "Hash": "4C5727688842A42C83FF826FC792012245005906F649514057C73528BC48AE48"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Sapper.asset",
+    "Hash": "18968677C44B7B75BEB8EA90206202013336A7E62C917B2991A737F8C10BCA80"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\CardData\\Soldier\\Sapper.asset.meta",
+    "Hash": "F2D43E7DF4673FB777313032D0A7D81CC6713F942A75CF99BB237B4DBACD9E0A"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Enemy Data\\BossData.asset",
+    "Hash": "48DBC30EC93DA6F365A249A588F864BE728CC7A7513AFF678593AD263E4964F0"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Enemy Data\\BossData.asset.meta",
+    "Hash": "A63CD948FA2792E1BB6EE563F838EBF82777EF0D88B69A6CE5295F6069335D75"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Enemy Data\\MinorEnemy1Data.asset",
+    "Hash": "19923BE06DF3EF74586658ABCB32AC8AED2DE784A2DBA1B01BF8855703ADECC4"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Enemy Data\\MinorEnemy1Data.asset.meta",
+    "Hash": "EB69B0E2DFA76C3E7114696BE4C0B6B847D189DBCA7F14F6EB0DF18740F78CA7"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Enemy Data\\Theft Enemy Data.asset",
+    "Hash": "432A31CCB285362F92B11FE190C4284218EFE436D65CCB93F594376D9DBFECBD"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Enemy Data\\Theft Enemy Data.asset.meta",
+    "Hash": "BD9FA6639A01281C6E4A0CBEA649A3F921E59975964BDA10359329CB2B9F318F"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\AfterRoomLoaded Event.asset",
+    "Hash": "A238B594C09FE601DFC32DC8389C7584CD66C7D0358E2C2D539F5949CE6FECCD"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\AfterRoomLoaded Event.asset.meta",
+    "Hash": "3F3242C509AC0B9A4A3D3FDB889E66767DF94A9535DE3807C9EDE28A4BF1C36C"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\DiscardCard Event.asset",
+    "Hash": "8EA1700C4A0F0733D461603CD787A364663EB47FB5C458E98EF752BC7B68479D"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\DiscardCard Event.asset.meta",
+    "Hash": "7A1F5EAAD4F0CADCD3F6FE20269D294E205CB7FC58FD645DA0373B0AF3C23991"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\LoadMap Event.asset",
+    "Hash": "582D9CA6A9AE3AB5B9DCE2EFF1DD4A42D959B1CBB8A1717B7C47BFADEE14955E"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\LoadMap Event.asset.meta",
+    "Hash": "0553897BC90F001D47EAA022522436D3B0EF133EDB6871F283A91147FBC596C7"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\LoadMenu Event.asset",
+    "Hash": "4D377D1EE1443268361C2F53279B66E54E7E56B787CF43F9C670538620D1CAA2"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\LoadMenu Event.asset.meta",
+    "Hash": "EE8B6D3C7ECEB01121EB24FC4D155CF52DF5F4CF8AB87CCE5AD2B50C326909CB"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\LoadRoom Event.asset",
+    "Hash": "67A5851C26F80758F3959CAF5B32F3ACB948C529A1CE93DF27B6E59CB0F0E781"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\LoadRoom Event.asset.meta",
+    "Hash": "BC5547894BED4DAEC97CBC730BFDEB872E6F77D5B5D446150DF13626FE9276F4"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\NewGame Event.asset",
+    "Hash": "CDD5F891FF8F78F8152EA513250B73B350B4B909EAD093CF2B2398137416367E"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\NewGame Event.asset.meta",
+    "Hash": "E3FF9F34B7E0FD61657D5DBB114BB5811813606370E4741E95761423FC68ED3B"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\TurnBase.meta",
+    "Hash": "8203A66CF0B0DD42E55EECF4C5758C4D75F421AC61C2E6F68D233DF3AAC6803F"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\UpdateRoom Event.asset",
+    "Hash": "1EBAB1C457376753B36EF97E1AACBA7661F111DE376BC7736428549069D692DB"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\UpdateRoom Event.asset.meta",
+    "Hash": "892E77F2F5D0C23DEBEE9CD4FEEA2FFCAEFB90D27E3488FCC5232006DC372D8D"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\TurnBase\\EnemyTurnBegin.asset",
+    "Hash": "991F6D50DD48ABB533808FFA5E60AFE8B957DE25EB9EBF95FA04DB37481074E5"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\TurnBase\\EnemyTurnBegin.asset.meta",
+    "Hash": "995B719A216B9307292177C00DE3533D8D922A9DE24AA91DD8F839269615A5B5"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\TurnBase\\EnemyTurnEnd.asset",
+    "Hash": "4F6636576B339812464F642C8D9A7DEB8FFF147C769BD53AFE4802AD142C9127"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\TurnBase\\EnemyTurnEnd.asset.meta",
+    "Hash": "F15D8C3EBE6F206BFE4DC89D18470EAF7DEEFA9EF706B65CB40EDC98603DB909"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\TurnBase\\Game Lost Event.asset",
+    "Hash": "D752B1EAE07B7FBD61CD8641B41069A804E2FC2E61219FE783D0FBB2B401EE2D"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\TurnBase\\Game Lost Event.asset.meta",
+    "Hash": "2023B23CDC0F61DDD42F5A492970D0645E4366DA6239B8FB3B929CE216D0CE0D"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\TurnBase\\GameEnd.asset",
+    "Hash": "0DE15474C47D44565C6C413FCD9045057C8A2595DF9F2FFDE245DF3CE830C4F8"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\TurnBase\\GameEnd.asset.meta",
+    "Hash": "0BF55714EC6DAB26C50333945AABFAF38E407C8DE88375C35B7F644B07E1EE3F"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\TurnBase\\GameStart.asset",
+    "Hash": "9A5CC130945472026B07738C045039D034C6BF3CEF0732F5B057B3E05FF4B031"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\TurnBase\\GameStart.asset.meta",
+    "Hash": "1FF8B47511FCB71DC3C11527E76C897CCBC9DF861A473A93BEC6FB7F92C9FFDD"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\TurnBase\\PlayerTurnBegin.asset",
+    "Hash": "1E88E85AADF5CB977A5011970CBA788BA5ADC1742911071B8C6E79BF663C8141"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\TurnBase\\PlayerTurnBegin.asset.meta",
+    "Hash": "01B3B55779C89DDA93C6CCBACFF4CEF5F0574CFFD7FDC0685F73927D8F562CE4"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\TurnBase\\PlayerTurnEnd.asset",
+    "Hash": "BF4848A9240D03B499892200BFCDBDB6BD2C769C79909F4366FFB5AAA7774929"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Events\\TurnBase\\PlayerTurnEnd.asset.meta",
+    "Hash": "89657C144F35996F93E0203FD4470869259EF705664C96F0C6CD25DA15BB8C78"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Item Data\\FarmerLegionSO.asset",
+    "Hash": "4D4A74E8F1D068C8953D126338A8A380C8DE109F9D02AD952AFAF468F069CBAD"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Item Data\\FarmerLegionSO.asset.meta",
+    "Hash": "9C26B6EE6A6FA7C1BD88869E5C40A4C45A3A1635B29994C1CD8944E1536D543C"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Item Library\\NewGameItem Library.asset",
+    "Hash": "C968C05B6AB9FB008044A3B6DCD566A37700666CA07AFEC1C2408D9E60784AAB"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Item Library\\NewGameItem Library.asset.meta",
+    "Hash": "DFB4C0AF3CD6F1292602C5A24CE39EDE0B140935E43501987EC2E123693F0F15"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Item Library\\PlayerCurrent Library.asset",
+    "Hash": "D9E6572A318246224D00B7C4212034C370AF27C0CF162D4A347287F388B539CE"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Item Library\\PlayerCurrent Library.asset.meta",
+    "Hash": "83460F11F9B5A91287DB91EB9E330A78222EA69AD546B4CDCDEF409AF927C74C"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Player\\GameBoardData.asset",
+    "Hash": "7D041A999CD68722B6A9A8C9CBE0D709824595C186055B6032C548BAF5EBF82C"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Player\\GameBoardData.asset.meta",
+    "Hash": "1BB908C0E42E1E479647782B4E97D85F7E5D03B228ABA1F7A464A374882A520D"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\RoomData\\Boss.asset",
+    "Hash": "0124C13E1B401F319310585914172E7329164CA2021CDC6C250B3D5F2D8E2294"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\RoomData\\Boss.asset.meta",
+    "Hash": "EEC889F16D82CBBED1D5A8CA886C766EFA7CCDF86E4637FFB8FC848A537A6D59"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\RoomData\\EliteEnemy.asset",
+    "Hash": "7AA2ECC7BEB90157304C2052021239CB12D90FA55057CA3BAF76225B399965EE"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\RoomData\\EliteEnemy.asset.meta",
+    "Hash": "B0AB9F2FAEE95F594E3348422A0ED68F8899C9FBC554209C84E22FE9B7EF68E5"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\RoomData\\MinorEnemy.asset",
+    "Hash": "37571E8176182625636A8F4C76FCF599D0F31904C7B1428D053C4EB639369673"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\RoomData\\MinorEnemy.asset.meta",
+    "Hash": "F342E9FA9A3C621D333007DCDBB8D2E3B7AD1F2D2FCB46B432E495DFD00BB911"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\RoomData\\Reward.asset",
+    "Hash": "2A49839304E055DB6769A2627AB12F7048AED0459AE5A7CB68CB2D0A45F60714"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\RoomData\\Reward.asset.meta",
+    "Hash": "D330CCE5353CB340E12CA2EE8E8256A739A11DBEF72864FDF4CC635CAA2E406C"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\RoomData\\Shop.asset",
+    "Hash": "0F489DAFB92FACE9698673DFD782008AB95AE69123E63AC1A1377748CE0E3CDE"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\RoomData\\Shop.asset.meta",
+    "Hash": "3708DCAFF91B57F8A830B69FC030D3CFF991D017C3AF83C6149707B4DEC2A983"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Settings\\MapConfig.asset",
+    "Hash": "0323B099452809F23EA1F21CCE0DC3E3255A8B0F96CB594A52ADDD8E4DF5BAD9"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Settings\\MapConfig.asset.meta",
+    "Hash": "9FAFDBB8BB94D629598BF8EEFED2208F7565C9CC1658D4A8FCC6A7ED27117A88"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Settings\\MapLayoutSO.asset",
+    "Hash": "7E7CA6713DCEC464ECEC3CE305BD9CA93B3A3E44BA5759513B6177068B769F8B"
+  },
+  {
+    "Path": "E:\\Portfolio-Card-Clone\\Assets\\Data\\Settings\\MapLayoutSO.asset.meta",
+    "Hash": "16AAD2486B89025A75623193A06DAE73F1CA24CDE69AE5EB0BDEB7D0F108442C"
+  }
+]

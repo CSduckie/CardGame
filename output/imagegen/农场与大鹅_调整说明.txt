@@ -1,0 +1,17 @@
+编辑方式：内置 image_gen 图像编辑。
+资源：Assets/Art/Background/农场战场背景.png；Assets/Art/AI Asset/大鹅税务官.png。
+变化：四角装饰缩小、外围更开阔；三战场背景向左轻移；大鹅背景由紫色改为灰蓝色。保留原素材 GUID。
+原图备份：.utmp/farm-refinement/baseline/。
+
+农场编辑提示词：
+Edit the provided farm battlefield background image. This is the SAME artwork being refined for card-game UI readability. Preserve its exact 16:9 landscape aspect ratio (1672x941 if possible), warm ochre/umber earth color, black hand-inked contours, vintage printed grain, farm theme and overall aesthetic. Do NOT add text, cards, UI, grid lines, characters or animals.
+
+Requested changes: all four corner/perimeter objects are currently too large and crowd the game board, especially the barn and props on the left. Reduce the apparent LINEAR SIZE of the barn, wheelbarrow, hay bales, cabbage/ pumpkin cluster, right-corner plants and fence posts to roughly 55-60% of their current sizes. Keep each group tucked tightly against its respective outer corner or edge; move left-side props farther left as they become smaller, allowing natural cropping by the image edge. The barn should now be a small upper-left corner vignette whose visible rightmost wall ends before x=10% of the canvas, and it should extend down no farther than y=18%. Wheelbarrow/hay should occupy only the extreme left 7-8%. Bottom-left vegetables should remain within x<10% and y>85%. Right-side decorations should be thinner and tucked within x>96%, with very small corner clusters. Shrink the top-right tree and move its visible mass up/right so it does not dominate the corner. The top wheat and fence strip should be shallow, only the top 10% or less.
+
+The center and all card placement zones must become a much larger unobstructed, continuous dusty-earth clearing: x=11%-95%, y=12%-94% should be visually quiet with only the original subtle ground texture, no objects projecting into it. Extend the existing brown ground seamlessly wherever the resized decorations formerly occupied space. Retain all four farm corner identities, simply much smaller with more negative space. Keep the same earth tone across the expanded clearing, avoid patches or obvious rectangular fills. This is a targeted layout edit, not a different farm or a new illustration style. Full bleed, opaque, no border.
+
+大鹅编辑提示词：
+Edit the provided goose tax collector portrait. Change ONLY the purple BACKGROUND field behind the character to a muted, medium-dark slate blue-gray (approximately #526A7A). Preserve the subtle printed paper grain and even tonal texture across that newly colored background. The desired result is a calm desaturated blue-gray backdrop that contrasts with the white goose and red robe, fitting a warm ochre farm battlefield.
+
+Strict invariants: keep the exact same goose design, identity, pose, stern face, orange beak, white curved neck and feathers, black hat with red plume and blue/gold trim, raised red stamp, open ledger with markings, belt, coin pouch, costume colors, ink outlines, proportions, paper texture on the character, and precise placement/crop. Do not recolor any purple/blue areas that belong to the COSTUME or accessories. Change only the open background behind and between the silhouette's parts. Do not redraw the character, do not add props, do not remove anything. Keep the original 1035x1519 portrait composition and resolution if possible. Opaque full-bleed background, no frame, no text, no UI, no added border. This is a background-color replacement only.
+

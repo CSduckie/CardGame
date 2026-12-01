@@ -1,0 +1,1 @@
+{"MonoBehaviour":{"m_Enabled":true,"m_EditorHideFlags":0,"m_Name":"GameBoardData","m_EditorClassIdentifier":"Assembly-CSharp::GameBoardDataSO","columnDataList":[{"value":1,"isMultiply":false},{"value":2,"isMultiply":true},{"value":3,"isMultiply":false},{"value":4,"isMultiply":false}]}}

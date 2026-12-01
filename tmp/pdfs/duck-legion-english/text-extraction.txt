@@ -1,0 +1,243 @@
+PAGE 1
+DUCK LEGION / CARD MECHANICS
+01 / 12
+UNIT CARD / ADDITIVE
+Farmer
+Base Additive Value
+1
+Strength in Numbers
+Whenever you deploy a Farmer, recalculate the rally
+bonus for every Farmer on the board. Each receives +1
+to its value for every other Farmer currently present.
+CARD ATLAS
+DEPLOY / ADVANCE / COMBINE
+
+
+PAGE 2
+DUCK LEGION / CARD MECHANICS
+02 / 12
+UNIT CARD / ADDITIVE
+Knight
+Base Additive Value
+3
+Core Damage
+Contributes a base additive value of 3. Combine it with
+column modifiers and multiplier cards to build your
+legion's damage output.
+CARD ATLAS
+DEPLOY / ADVANCE / COMBINE
+
+
+PAGE 3
+DUCK LEGION / CARD MECHANICS
+03 / 12
+UNIT CARD / ADDITIVE
+Archer
+Base Additive Value
+2
+Formation into Multiplier
+On deployment, becomes a multiplier card if the tile
+immediately to its right already contains a card.
+Otherwise, it remains additive. This condition is
+checked only when the Archer is deployed.
+CARD ATLAS
+DEPLOY / ADVANCE / COMBINE
+
+
+PAGE 4
+DUCK LEGION / CARD MECHANICS
+04 / 12
+UNIT CARD / ADDITIVE
+Samurai
+Base Additive Value
+2
+Growth with Every Step
+Each successful move to the right adds 1 point of
+growth. This growth is applied to its value during
+subsequent advances. Skipping a move while frozen
+grants no growth.
+CARD ATLAS
+DEPLOY / ADVANCE / COMBINE
+
+
+PAGE 5
+DUCK LEGION / CARD MECHANICS
+05 / 12
+UNIT CARD / ADDITIVE
+Berserker
+Base Additive Value
+12
+Reliable Heavy Hitter
+Starts with a base additive value of 12 and ignores
+column modifiers and special tile effects. Enemy
+abilities can still affect it.
+CARD ATLAS
+DEPLOY / ADVANCE / COMBINE
+
+
+PAGE 6
+DUCK LEGION / CARD MECHANICS
+06 / 12
+UNIT CARD / ADDITIVE
+Bomber
+Base Additive Value
+0
+A Gamble at the End
+Upon reaching the final column, has a 60% chance to
+add 5-9 to its current value and a 40% chance to leave
+the board immediately. Ignores column modifiers and
+special tile effects.
+CARD ATLAS
+DEPLOY / ADVANCE / COMBINE
+
+
+PAGE 7
+DUCK LEGION / CARD MECHANICS
+07 / 12
+UNIT CARD / MULTIPLIER
+Minister
+Base Multiplier Contribution
+1
+Strength from Fallen Allies
+Whenever another card on the board triggers its death
+effects, Minister accumulates 1 point of growth. This
+growth increases its multiplier contribution during
+subsequent advances.
+CARD ATLAS
+DEPLOY / ADVANCE / COMBINE
+
+
+PAGE 8
+DUCK LEGION / CARD MECHANICS
+08 / 12
+UNIT CARD / ADDITIVE
+Sapper
+Base Additive Value
+2
+Clear and Convert
+Immune to special tile effects. After advancing onto a
+special tile, removes that tile's effect and becomes a
+multiplier card. After advancing onto an ordinary tile,
+returns to being additive.
+CARD ATLAS
+DEPLOY / ADVANCE / COMBINE
+
+
+PAGE 9
+DUCK LEGION / CARD MECHANICS
+09 / 12
+UNIT CARD / MULTIPLIER
+Commander
+Base Multiplier Contribution
+1
+Multiplier Support
+Provides a base contribution of 1 to the total multiplier.
+Pair it with additive cards to increase combined
+damage, and use column modifiers during its advance
+to strengthen its multiplier contribution.
+CARD ATLAS
+DEPLOY / ADVANCE / COMBINE
+
+
+PAGE 10
+DUCK LEGION / CARD MECHANICS
+10 / 12
+UNIT CARD / ADDITIVE
+Lone Ranger
+Base Additive Value
+6
+Stronger Alone
+While it is the only card in its column, its base value
+rises from 6 to 12. If another card enters that column, it
+returns to 6. Column modifiers and tile effects still apply.
+CARD ATLAS
+DEPLOY / ADVANCE / COMBINE
+
+
+PAGE 11
+DUCK LEGION / CARD MECHANICS
+11 / 12
+SKILL CARD / SINGLE RESOLUTION
+Additive Boost
+Temporary Additive Bonus
++10
+Boost Base Damage
+Adds 10 to the temporary additive total for the next
+damage resolution. The bonus is cleared after that
+resolution, and the skill card is consumed when used.
+CARD ATLAS
+DEPLOY / ADVANCE / COMBINE
+
+
+PAGE 12
+DUCK LEGION / CARD MECHANICS
+12 / 12
+SKILL CARD / SINGLE RESOLUTION
+Multiplier Boost
+Temporary Multiplier Bonus
++2
+Amplify the Combination
+Adds 2 to the total multiplier for the next damage
+resolution. The bonus expires afterward, and the card is
+consumed on use. This adds 2 to the multiplier; it does
+not simply double final damage.
+CARD ATLAS
+DEPLOY / ADVANCE / COMBINE
+
+
+PAGE 13
+DUCK LEGION / SPECIAL TILE
+01 / 05
+Freeze Tile
+Skip One Advance
+Freezes a card, causing it to skip its next rightward advance. The freeze then
+clears, changing how long the card stays in place and when it combines with
+ other units.
+BATTLEFIELD MECHANICS
+SPECIAL TILE
+
+
+PAGE 14
+DUCK LEGION / SPECIAL TILE
+02 / 05
+Tower Tile
+Current Value +2
+ When triggered, increases the card's current value by 2. Both additive and
+ multiplier cards can benefit from this increase.
+BATTLEFIELD MECHANICS
+SPECIAL TILE
+
+
+PAGE 15
+DUCK LEGION / SPECIAL TILE
+03 / 05
+Poison Tile
+Halve the Current Value
+ When triggered, halves the card's current value and discards any fractional
+ remainder. Weigh this reduction against the benefits of the card's route.
+BATTLEFIELD MECHANICS
+SPECIAL TILE
+
+
+PAGE 16
+DUCK LEGION / SPECIAL TILE
+04 / 05
+Trap Tile
+Destroy the Card, Clear the Trap
+ When triggered, destroys the card and removes the trap. The tile then
+becomes an ordinary tile, allowing later cards to pass without triggering the
+ same hazard.
+BATTLEFIELD MECHANICS
+SPECIAL TILE
+
+
+PAGE 17
+DUCK LEGION / BOSS WARNING STATE
+05 / 05
+Boss Warning
+First-Column Strike Incoming
+ Every second player turn, the Boss marks the first column. When that turn
+ends, all cards in the marked column are destroyed before normal damage
+ resolution.
+BATTLEFIELD MECHANICS
+BOSS WARNING STATE

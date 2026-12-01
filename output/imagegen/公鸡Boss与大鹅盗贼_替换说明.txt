@@ -1,0 +1,16 @@
+公鸡 Boss 与大鹅盗贼：战斗头像替换
+
+新增素材：
+Assets/Art/AI Asset/公鸡Boss.png（1024×1536，来自 output/imagegen/公鸡Boss_角色图_v1.png）
+Assets/Art/AI Asset/大鹅盗贼.png（1024×1536，来自 output/imagegen/大鹅盗贼_角色图_v1.png）
+导入：Sprite Single、FullRect、PPU 512、Bilinear、Clamp、无MipMap、无压缩、最大尺寸2048。
+
+绑定：
+Assets/Data/Enemy Data/BossData.asset 的 enemyImage -> 公鸡Boss.png
+Assets/Data/Enemy Data/Theft Enemy Data.asset 的 enemyImage -> 大鹅盗贼.png
+仅以上两份敌人数据的图片引用发生变化，沿用现有 EnemyUIController 和头像框内的正方形裁切。
+
+验证：
+已分别进入 EliteEnemy 和 Boss 战斗，读取到正确新Sprite；164×164裁切区域启用，图片保持2:3原始比例、顶部对齐，原有外框保留。
+截图：output/imagegen/大鹅盗贼_战斗头像效果.png、output/imagegen/公鸡Boss_战斗头像效果.png。
+运行检查Console无错误；退出播放后恢复15个运行数据资产，项目数据/场景/脚本/预制体哈希与播放前一致。

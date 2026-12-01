@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Commander
   m_EditorClassIdentifier: Assembly-CSharp::CardDataSO
   cardName: Commander
-  cardImage: {fileID: 21300000, guid: bf214a40e48f5434dbda994699fdb589, type: 3}
+  cardImage: {fileID: -6264539959645094324, guid: b6f76681302984049a7619a2e811b8ef, type: 3}
   cardType: 0
   isMultiply: 1
   Attack: 1

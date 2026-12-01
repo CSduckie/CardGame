@@ -1,0 +1,31 @@
+    private void UpdateCardUI(Card _card, SlotController _cardSlot)
+    {
+        //更新卡片UI
+        //新的伤害值
+        int newCardValue = 0;
+        //判断当前卡牌和新slot是否都是Multiply
+        int cardBaseAttack = _card.cardData.Attack + _card.cardAttackModifier;
+        //Debug.Log("cardBaseAttack: " + cardBaseAttack);
+        //Debug.Log("_card.cardAttackModifier: " + _card.cardAttackModifier);
+        if (_cardSlot.isMultiply)
+        {
+            newCardValue = cardBaseAttack * _cardSlot.value;
+        }
+        else
+        {
+            newCardValue = cardBaseAttack + _cardSlot.value;
+        }
+
+        //检查卡牌是否处于不受任何modifier影响状态
+        if (!_card.GetComponent<Card>().isIgnoreModifier)
+        {
+            _card.GetComponent<Card>().attackText.text = newCardValue.ToString();
+        }
+
+        //检查是否是特殊格子
+        if (_cardSlot.isSpecial)
+        {
+            //传入TargetSlot
+            _card.GetComponent<Card>().CardOnSpecialGridEffect(_cardSlot);
+        }
+    }
