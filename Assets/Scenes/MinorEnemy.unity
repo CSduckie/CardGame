@@ -3837,7 +3837,7 @@ GameObject:
   - component: {fileID: 1806380605}
   - component: {fileID: 1806380604}
   m_Layer: 0
-  m_Name: BG1
+  m_Name: BG14
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
