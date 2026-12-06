@@ -22,6 +22,12 @@
 
 # Recordings can get excessive in size
 /[Rr]ecordings/
+/output/gameplay-videos/
+/output/gameplay-videos-v2/
+/output/gameplay-edit/
+/tmp/gameplay-recording/
+/tmp/gameplay-recording-v2/
+/tmp/gameplay-edit/
 
 # Uncomment this line if you wish to ignore the asset store tools plugin
 # /[Aa]ssets/AssetStoreTools*
